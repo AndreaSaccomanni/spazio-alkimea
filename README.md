@@ -4,7 +4,7 @@ Sito multi-pagina per **Spazio Alkimea**, lo studio privato di movimento e allen
 
 ## La direzione
 
-Il sito riprende il profilo Instagram [@spazio_alkimea](https://www.instagram.com/spazio_alkimea/): il pay-off **“Educati al benessere”**, l'idea di *educere* come “tirare fuori”, il movimento come esperienza e crescita, lo studio privato su appuntamento. La grafica usa osso, carbone e ottone, con Fraunces per la voce editoriale e Archivo per il testo.
+Il sito riprende il profilo Instagram [@spazio_alkimea](https://www.instagram.com/spazio_alkimea/): il pay-off **“Educati al benessere”**, l'idea di *educere* come “tirare fuori”, il movimento come esperienza e crescita, lo studio privato su appuntamento. La grafica applica la **Brand Guideline Spazio Alkimea del 29/08/2025**: Nero `#000000`, Giallo Ambra `#FDC55B`, Bianco Perla `#F9F9F9`; Source Serif 4 per la voce editoriale e Poppins per interfaccia e payoff. Logo e marchio sono i file ufficiali derivati dal PDF, con varianti per nero, perla e ambra; le fotografie sono in bianco e nero, l'ambra è l'unico accento di colore.
 
 ## Pagine
 
@@ -22,7 +22,7 @@ Il sito riprende il profilo Instagram [@spazio_alkimea](https://www.instagram.co
 | `contatti.html` | Telefono, WhatsApp, indirizzo, come funziona il primo colloquio |
 | `404.html` | Pagina di errore autonoma per GitHub Pages |
 
-Asset: `assets/css/site.css`, `assets/js/site.js`, `assets/fonts/` (Fraunces e Archivo, SIL OFL), `assets/img/` (foto derivate dal profilo Instagram e grafica del brand).
+Asset: `assets/css/site.css`, `assets/js/site.js`, `assets/fonts/` (Source Serif 4 e Poppins, SIL OFL), `assets/img/` (logo ufficiale, foto derivate dal profilo Instagram e grafica del brand).
 
 ## Anteprima locale
 
@@ -53,6 +53,13 @@ Tutti i link interni e gli asset sono relativi, quindi il sito funziona sia nell
 3. In **Settings → Pages → Custom domain** inserisci lo stesso dominio e attiva HTTPS.
 4. Aggiorna gli URL assoluti elencati sopra con il nuovo dominio.
 
+## Identità visiva
+
+- Brand guideline: `29/08/2025`, con palette, tipografia, logo, marchio e mood.
+- Logo: `assets/img/logo-dark.png`, `logo-light.png`, `logo-amber.png`; versioni impilate `logo-stacked-*.png`; marchio `mark-*.png`.
+- Font self-hosted: Source Serif 4 (`.woff2`) e Poppins 200/300/400/600 (`.woff2`), licenze OFL in `assets/fonts/`.
+- Le fotografie sono trattate in scala di grigi via CSS; l'ambra resta riservata a marchio, bottoni, link e CTA.
+
 ## Contenuti e immagini
 
 - Testi e citazioni sono adattati dal profilo Instagram pubblico `@spazio_alkimea` e dalle informazioni del cliente (telefono, indirizzo, servizi, collaborazioni).
@@ -72,4 +79,4 @@ Tutti i link interni e gli asset sono relativi, quindi il sito funziona sia nell
 
 ## Licenza
 
-Codice del sito: uso del cliente. Font Fraunces e Archivo: SIL Open Font License. Fotografie: © Spazio Alkimea / Giacomo Spaccini.
+Codice del sito: uso del cliente. Font Source Serif 4 e Poppins: SIL Open Font License. Logo e marchio: Brand Guideline Spazio Alkimea 29/08/2025. Fotografie: © Spazio Alkimea / Giacomo Spaccini.

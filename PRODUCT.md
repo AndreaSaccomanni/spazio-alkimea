@@ -34,6 +34,10 @@ Un solo passo: **prenotare un colloquio** tramite telefono o WhatsApp. Non ci so
 
 Nessun database, autenticazione, area riservata, form o cookie. Solo pagine statiche, pronte per GitHub Pages e per un dominio futuro.
 
+## Identità
+
+Brand Guideline Spazio Alkimea 29/08/2025: Nero #000000, Giallo Ambra #FDC55B, Bianco Perla #F9F9F9; Source Serif 4 + Poppins; logo e marchio ufficiali.
+
 ## Fonti
 
-Profilo Instagram pubblico `@spazio_alkimea` (post del 2025–2026), scheda Google Maps, informazioni fornite dal committente. I testi del sito sono adattamenti editoriali da verificare con il cliente prima della pubblicazione.
+Brand Guideline 29/08/2025, profilo Instagram pubblico `@spazio_alkimea` (post del 2025–2026), scheda Google Maps, informazioni fornite dal committente. I testi del sito sono adattamenti editoriali da verificare con il cliente prima della pubblicazione.
