@@ -40,7 +40,7 @@ Niente gradienti, niente glass decorativo. Il blur è usato solo per l'header qu
 - Griglie editoriali asimmetriche; niente griglie di card icona+titolo+testo.
 - Immagini 4:5, radius 10–14 px; fotografie in scala di grigi.
 - Bordi 1 px perla su nero, neri su perla.
-- Una banda perla (manifesto) e una CTA ambra per pagina: il ritmo è nero → perla → nero → ambra.
+- La home alterna nero → perla (manifesto) → nero → ambra (CTA). Le pagine interne restano nere, con card perla nei contatti e CTA ambra.
 
 ## Movimento
 
