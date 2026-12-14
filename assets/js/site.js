@@ -108,7 +108,7 @@
             }
         });
 
-        var desktop = window.matchMedia("(min-width: 981px)");
+        var desktop = window.matchMedia("(min-width: 1061px)");
         var onDesktop = function (event) {
             if (event.matches) close(false);
         };

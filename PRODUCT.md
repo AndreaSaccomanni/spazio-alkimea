@@ -2,7 +2,7 @@
 
 ## Cos'è
 
-Studio privato di movimento e allenamento a Orvieto, fondato da Giacomo Spaccini, educatore e allenatore. Offre personal training in studio, coaching online e meditazione. Si riceve solo su appuntamento.
+Studio privato di movimento e allenamento a Orvieto, fondato da Giacomo Spaccini, educatore e allenatore. Offre personal training in studio, Calisthenics Kids & Teens, coaching online, MeditAction, ingressi singoli e workshop. Si riceve solo su appuntamento.
 
 ## Promessa
 
@@ -26,8 +26,8 @@ Un solo passo: **prenotare un colloquio** tramite telefono o WhatsApp. Non ci so
 - Fondatore: Giacomo Spaccini, educatore e allenatore.
 - Sede: Str. dell'Arcone, 05018 Orvieto (TR). Studio privato, solo su appuntamento.
 - Contatti: 351 947 6874; Instagram `@spazio_alkimea`; online.
-- Servizi: personal training (1 ora, solo o in coppia, singolo o pacchetto), coaching online, meditazione.
-- Collaborazioni: Francesca Manzi (psicologa), Maddalena Pimponi (psicologa), Ciconia Calcio.
+- Servizi: personal training (1 ora, solo o in coppia, singolo o pacchetto), Calisthenics Kids & Teens, coaching online, MeditAction, ingresso singolo, workshop ed eventi.
+- Collaborazioni: Marco Menichetti (osteopata), Alessandro Saccomanni (massaggiatore sportivo), Francesca Manzi (psicologa), Maddalena Pimponi (psicologa), Prozis, Ciconia Calcio.
 - Metodo: anamnesi, obiettivi, tecnica, autonomia; PNF e mobilità.
 
 ## Vincoli

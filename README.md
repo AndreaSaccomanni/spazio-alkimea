@@ -10,15 +10,21 @@ Il sito riprende il profilo Instagram [@spazio_alkimea](https://www.instagram.co
 
 | File | Contenuto |
 |---|---|
-| `index.html` | Home: hero, manifesto, percorsi, spazio, metodo, tre note dal diario, collaborazioni, CTA |
-| `metodo.html` | Anamnesi, PNF, tecnica, percorso in quattro passaggi |
-| `servizi.html` | Panoramica dei tre percorsi e FAQ |
+| `index.html` | Home: hero, manifesto, percorsi, spazio, metodo, recensioni, collaborazioni, CTA |
+| `manifesto.html` | Il manifesto: educere, sport come strumento educativo, rete e progetti futuri |
+| `genesi.html` | Nome, simbolo, tipografia, palette e applicazioni del marchio |
+| `metodo.html` | Ascolto, valutazione, tecnica, verifica e autonomia |
+| `servizi.html` | Panoramica dei cinque percorsi e FAQ |
 | `personal-training.html` | Allenamento in studio, 1 ora, da solo o in coppia |
-| `coaching-online.html` | Percorso a distanza |
-| `meditazione.html` | Pratica guidata di respirazione e consapevolezza |
+| `kids-teens.html` | Calisthenics per bambini e ragazzi fino ai 18 anni |
+| `coaching-online.html` | Percorso a distanza, quattro livelli di affiancamento |
+| `meditazione.html` | MeditAction: movimento, respiro e presenza |
+| `ingresso.html` | Ingresso singolo nello studio, in autonomia |
+| `workshop.html` | MeditAction, calisthenics, team building e speech |
+| `diario.html` | Sei note dal profilo Instagram: metodo, persone, spazio |
+| `collaborazioni.html` | La rete di professionisti intorno alla persona |
 | `lo-spazio.html` | Galleria, attrezzi, indirizzo e accesso su appuntamento |
-| `chi-sono.html` | Giacomo Spaccini, filosofia e rete di professionisti |
-| `diario.html` | Sei post dal profilo Instagram |
+| `chi-sono.html` | Giacomo Spaccini: biografia, formazione e visione |
 | `contatti.html` | Telefono, WhatsApp, indirizzo, come funziona il primo colloquio |
 | `404.html` | Pagina di errore autonoma per GitHub Pages |
 
@@ -65,7 +71,6 @@ Tutti i link interni e gli asset sono relativi, quindi il sito funziona sia nell
 - Testi e citazioni sono adattati dal profilo Instagram pubblico `@spazio_alkimea` e dalle informazioni del cliente (telefono, indirizzo, servizi, collaborazioni).
 - Fotografie: frame o immagini tratte dai post del profilo, usate per il sito ufficiale del cliente. Credito nel footer.
 - Prima della pubblicazione definitiva, il cliente deve confermare testi, disponibilità, collaborazioni e diritti sulle immagini.
-- I sei post del diario sono datati e linkano ai post originali. Per aggiornare il diario si modificano direttamente le voci in `diario.html` (e le tre anteprime in `index.html`).
 
 ## Scelte tecniche
 
