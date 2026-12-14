@@ -21,7 +21,6 @@ Il sito riprende il profilo Instagram [@spazio_alkimea](https://www.instagram.co
 | `meditazione.html` | MeditAction: movimento, respiro e presenza |
 | `ingresso.html` | Ingresso singolo nello studio, in autonomia |
 | `workshop.html` | MeditAction, calisthenics, team building e speech |
-| `diario.html` | Sei note dal profilo Instagram: metodo, persone, spazio |
 | `collaborazioni.html` | La rete di professionisti intorno alla persona |
 | `lo-spazio.html` | Galleria, attrezzi, indirizzo e accesso su appuntamento |
 | `chi-sono.html` | Giacomo Spaccini: biografia, formazione e visione |
