@@ -24,7 +24,7 @@ Un solo passo: **prenotare un colloquio** tramite telefono o WhatsApp. Non ci so
 
 - Nome: Spazio Alkimea — *Educati al benessere*.
 - Fondatore: Giacomo Spaccini, educatore e allenatore.
-- Sede: Str. dell'Arcone, 05018 Orvieto (TR). Studio privato, solo su appuntamento.
+- Sede: 05018 Orvieto (TR). Studio privato, solo su appuntamento.
 - Contatti: 351 947 6874; Instagram `@spazio_alkimea`; online.
 - Servizi: personal training (1 ora, solo o in coppia, singolo o pacchetto), Calisthenics Kids & Teens, coaching online, MeditAction, ingresso singolo, workshop ed eventi.
 - Collaborazioni: Marco Menichetti (osteopata), Alessandro Saccomanni (massaggiatore sportivo), Francesca Manzi (psicologa), Maddalena Pimponi (psicologa), Prozis, Ciconia Calcio.

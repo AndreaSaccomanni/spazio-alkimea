@@ -123,6 +123,48 @@
         });
     }
 
+    /* Long reviews: clamp to six lines and reveal the full text on request. */
+    var reviewCards = document.querySelectorAll(".review-card");
+    if (reviewCards.length) {
+        var reviewLineLimit = 6;
+        var measureReview = function (card) {
+            var text = card.querySelector(".review-text");
+            var button = card.querySelector(".review-toggle");
+            if (!text || !button) return;
+            if (card.classList.contains("is-expanded")) {
+                button.hidden = false;
+                return;
+            }
+            card.classList.remove("is-clampable");
+            var lineHeight = parseFloat(window.getComputedStyle(text).lineHeight) || 24;
+            var overflow = text.scrollHeight > lineHeight * reviewLineLimit + 2;
+            card.classList.toggle("is-clampable", overflow);
+            button.hidden = !overflow;
+        };
+        Array.prototype.forEach.call(reviewCards, function (card) {
+            var button = card.querySelector(".review-toggle");
+            if (!button) return;
+            button.addEventListener("click", function () {
+                var expanded = card.classList.toggle("is-expanded");
+                button.setAttribute("aria-expanded", expanded ? "true" : "false");
+                button.textContent = expanded ? "Mostra meno" : "Mostra altro";
+                measureReview(card);
+            });
+            measureReview(card);
+        });
+        var reviewFrame = 0;
+        var refreshReviews = function () {
+            window.cancelAnimationFrame(reviewFrame);
+            reviewFrame = window.requestAnimationFrame(function () {
+                Array.prototype.forEach.call(reviewCards, measureReview);
+            });
+        };
+        window.addEventListener("resize", refreshReviews);
+        if (document.fonts && document.fonts.ready) {
+            document.fonts.ready.then(refreshReviews);
+        }
+    }
+
     /* Small browser-surface detail: the year in the footer. */
     var year = document.querySelector("[data-year]");
     if (year) year.textContent = String(new Date().getFullYear());
