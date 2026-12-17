@@ -13,7 +13,7 @@
     <link rel="preload" href="assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/poppins-300.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="assets/fonts/poppins-600.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="assets/css/site.css?v=20261226">
+    <link rel="stylesheet" href="assets/css/site.css?v=20261228">
 
     <meta property="og:type" content="website">
     <meta property="og:locale" content="it_IT">
@@ -87,16 +87,19 @@
 
     <main id="contenuto" tabindex="-1">
 <section class="page-hero" aria-labelledby="page-title">
-    <div class="shell page-hero-grid">
+    <div class="shell page-hero-grid page-hero-grid-single">
         <div>
             <h1 class="display" id="page-title">Il tuo tempo, <em>il tuo spazio.</em></h1>
             <p class="lead">Un'ora di personal training in studio, da solo o in coppia, in un ambiente privato e accogliente, interamente dedicato a te. Un lavoro individuale sui tuoi obiettivi, sulla qualità del movimento e sul miglioramento del tuo stato di salute, per sviluppare maggiore consapevolezza e autonomia.</p>
             <div class="actions"><a class="btn btn-primary" href="contatti.html">Prenota un colloquio <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
         </div>
-        <figure class="page-hero-media">
-            <img src="assets/img/spazio-pnf.webp" width="1000" height="1250" alt="Giacomo accompagna un esercizio di mobilità nello studio" fetchpriority="high" decoding="async">
-            <figcaption class="caption"><span>Personal training</span><span>Solo su appuntamento</span></figcaption>
-        </figure>
+    </div>
+</section>
+<section class="quiet quiet-statement" aria-labelledby="pt-quote-title">
+    <div class="shell">
+        <img class="mark-large" src="assets/img/mark-amber.png" width="640" height="601" alt="" aria-hidden="true">
+        <h2 id="pt-quote-title">Ascolta il tuo corpo, lui conosce tutte le risposte.</h2>
+        <p class="quiet-sub">Il corpo è l'unico vero luogo che abiterai. È parte di ciò che sei. Imparare ad ascoltarlo, comprenderne il linguaggio e rispettarne gli insegnamenti è il primo passo per imparare ad amarlo.</p>
     </div>
 </section>
 <section class="section-tight">
@@ -104,39 +107,48 @@
         <aside class="service-aside">
             <h2>In sintesi</h2>
             <dl>
-                <div><dt>Durata</dt><dd>1 ora circa</dd></div>
-                <div><dt>Formato</dt><dd>Da solo, in due o massimo in tre</dd></div>
-                <div><dt>Dove</dt><dd>Studio privato, Orvieto</dd></div>
+                <div><dt>Durata</dt><dd>1 ora</dd></div>
+                <div><dt>Formato</dt><dd>Da solo o in coppia</dd></div>
+                <div><dt>Dove</dt><dd>Studio privato</dd></div>
                 <div><dt>Acquisto</dt><dd>Lezione singola o pacchetto</dd></div>
                 <div><dt>Accesso</dt><dd>Solo su appuntamento</dd></div>
-                <div><dt>Certificato</dt><dd>Certificato medico in corso di validità</dd></div>
             </dl>
         </aside>
         <div class="service-main">
             <section>
                 <div class="prose">
                     <h2>Su misura, <em>davvero.</em></h2>
-                    <p>Non esistono due persone uguali, e non esistono due percorsi uguali. Il personal training in Spazio Alkimea nasce dall'ascolto della persona e dalla costruzione di un lavoro che rispetti la sua storia, i suoi obiettivi e le sue possibilità.</p>
-                    <p>La lezione è privata: lo studio è a tua disposizione, senza altre persone, senza distrazioni. Questo permette di lavorare con attenzione, di correggere i dettagli e di creare un ambiente in cui è possibile sbagliare senza giudizio.</p>
+                    <p>Partiamo dalla tua storia, dal tuo rapporto con lo sport e dagli obiettivi che desideri raggiungere. Insieme costruiamo un percorso di allenamento cucito sulla tua persona, che tenga conto dei tuoi bisogni, dei tuoi tempi e delle tue caratteristiche.</p>
+                    <p>L'obiettivo è migliorare il tuo stato di salute, ma soprattutto fornirti gli strumenti per sviluppare autonomia e consapevolezza nel movimento e nel rapporto con il tuo corpo. Perché allenarsi non significa soltanto raggiungere un risultato, ma imparare a conoscere, rispettare, valorizzare e amare il proprio corpo, fidandosi del percorso che si sceglie di intraprendere.</p>
                 </div>
             </section>
             <section>
                 <div class="prose">
                     <h2>Come <em>si svolge.</em></h2>
-                    <p>Il primo incontro è dedicato all'ascolto e alla valutazione. Parliamo della tua storia, delle tue abitudini, delle tue esperienze sportive e dei tuoi obiettivi. Poi osserviamo il movimento, per capire da dove partire e quali sono le priorità.</p>
-                    <p>Da lì costruiamo un percorso personalizzato, che può includere lavoro sulla tecnica, sulla mobilità, sulla forza, sulla respirazione e sul controllo del corpo. Ogni proposta viene verificata e adattata in base alla tua risposta.</p>
-                    <p>Il feedback è continuo. Durante la lezione, ma anche dopo: il percorso non è mai statico, ma si evolve insieme a te.</p>
+                    <p>Si parte da un colloquio iniziale e dall'anamnesi, poi si passa alla pratica.</p>
+                    <p>Ogni lezione inizia con il riscaldamento, prosegue con il lavoro tecnico e gli esercizi mirati, accompagnati da una spiegazione chiara di ciò che stai facendo e del perché.</p>
+                    <p>La lezione è privata e interamente dedicata a te. Questo permette di seguire ogni fase del lavoro con minuziosa attenzione, correggere la tecnica, ricevere indicazioni puntuali e adattare gli esercizi in tempo reale, ottimizzando i tempi e rispettando le tue esigenze.</p>
                 </div>
-                <div class="pullquote">
-                    <p>Ascolta il tuo corpo. Ti sta parlando. Impara ad ascoltarlo, e non dovrai più affidarti a qualcun altro.</p>
-                    <cite>Il principio del personal training</cite>
+            </section>
+            <section>
+                <div class="prose">
+                    <h2>A chi <em>serve?</em></h2>
+                    <ul>
+                        <li>A chi riconosce il valore di un percorso e ha deciso di investire concretamente sulla propria salute.</li>
+                        <li>A chi vuole ricominciare a muoversi con criterio.</li>
+                        <li>A chi si allena già, ma desidera migliorare la qualità e consapevolezza.</li>
+                        <li>A chi vuole conoscere meglio il proprio corpo e imparare a portare ciò che apprende nella propria quotidianità.</li>
+                        <li>A chi preferisce un ambiente riservato e attento.</li>
+                        <li>A due persone che vogliono condividere lo stesso percorso.</li>
+                        <li>A chi ha sempre sentito lo sport come un mondo un po' distante, fatto di aspettative, confronti e modelli in cui non si è mai riconosciuto.</li>
+                        <li>A chi ha vissuto esperienze poco positive o non si è mai sentito a proprio agio in un contesto sportivo. Qui il movimento e il tuo corpo possono finalmente trovare un linguaggio diverso: non devi dimostrare nulla, ma semplicemente partire da ciò che tu sei.</li>
+                    </ul>
                 </div>
             </section>
             <section>
                 <div class="prose">
                     <h2>Cosa porti <em>a casa.</em></h2>
-                    <p>Il personal training non è solo un'ora di allenamento. È un percorso di apprendimento: impari a conoscere il tuo corpo, a riconoscere i segnali, a muoverti con più sicurezza e a gestire il tuo allenamento con autonomia.</p>
-                    <p>Il risultato più importante non è un numero, ma una maggiore consapevolezza. È la capacità di stare nel movimento con rispetto, attenzione e libertà.</p>
+                    <p>Il valore di ciò che ricevi supera di gran lunga quello che investi. Non stai pagando semplicemente un'ora di allenamento, ma accedendo a un servizio di altissima qualità e a un'esperienza che va ben oltre ciò a cui sei abituato. Uscito da qua, porti con te gli strumenti per vivere e amare il tuo corpo con maggiore autonomia e libertà, avvicinandoti realmente agli obiettivi che hai sempre desiderato raggiungere.</p>
                 </div>
             </section>
         </div>

@@ -959,6 +959,7 @@ strong { font-weight: 600; }
     gap: clamp(32px, 6vw, 82px);
     align-items: center;
 }
+.page-hero-grid.page-hero-grid-single { grid-template-columns: minmax(0, 1fr); }
 .servizi-hero-grid {
     display: grid;
     grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) 70px;
@@ -1139,6 +1140,22 @@ strong { font-weight: 600; }
 .quiet p { margin: 24px auto 0; max-width: 46ch; color: var(--muted); }
 .quiet .quiet-lead { margin-top: 12px; max-width: 30ch; color: var(--bone); font-family: var(--display); font-size: var(--quiet-size); line-height: 1.12; letter-spacing: -.02em; }
 .quiet .actions { margin-top: 30px; display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+.quiet-statement h2 {
+    max-width: 22ch;
+    white-space: normal;
+    font-weight: 700;
+    font-size: clamp(2rem, 4.4vw, 3.55rem);
+    line-height: 1.08;
+    letter-spacing: -.028em;
+    text-wrap: balance;
+}
+.quiet-statement .quiet-sub {
+    margin: 26px auto 0;
+    max-width: 58ch;
+    color: var(--muted);
+    font-size: clamp(1rem, .96rem + .18vw, 1.1rem);
+    line-height: 1.65;
+}
 
 /* --------------------------------------------------------------------------
    Diario page
