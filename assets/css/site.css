@@ -959,6 +959,24 @@ strong { font-weight: 600; }
     gap: clamp(32px, 6vw, 82px);
     align-items: center;
 }
+.servizi-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) 70px;
+    gap: clamp(16px, 3vw, 38px);
+    align-items: start;
+}
+.servizi-hero-side { grid-column: 2 / -1; }
+.servizi-hero-side p {
+    margin: 0;
+    max-width: 58ch;
+    color: var(--muted);
+    font-size: clamp(1rem, .96rem + .25vw, 1.12rem);
+    line-height: 1.6;
+}
+.servizi-hero-side .servizi-call { margin-top: 26px; }
+.servizi-call {
+    transition: background-color .18s var(--ease), color .18s var(--ease), transform .18s var(--ease-out), box-shadow .18s var(--ease);
+}
 .page-hero .display { max-width: 15ch; }
 .page-hero .lead {
     margin-top: clamp(22px, 3vw, 30px);
@@ -1371,6 +1389,8 @@ strong { font-weight: 600; }
     .section-head { grid-template-columns: 1fr; align-items: start; gap: 18px; }
     .section-head h2 { max-width: 16ch; }
     .spazio-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .servizi-hero-grid { grid-template-columns: 1fr; gap: 30px; }
+    .servizi-hero-side { grid-column: auto; }
     .page-hero-media { width: min(100%, 560px); }
     .page-hero-media img { aspect-ratio: 5 / 6; }
     .split-reverse .split-media { order: 0; }
@@ -1442,6 +1462,7 @@ strong { font-weight: 600; }
 
 @media (hover: hover) and (pointer: fine) {
     .btn:hover .icon { transform: translateX(3px); }
+    .servizi-call:hover { background: #eab34a; transform: translateY(-2px); box-shadow: 0 10px 24px rgba(253, 197, 91, .24); }
     .link-arrow:hover .icon { transform: translateX(3px); }
     .main-nav a:hover::after { transform: scaleX(1); }
     .percorso:hover::before { opacity: 1; }
@@ -1582,7 +1603,9 @@ html:not(.js) .menu-panel { display: none; }
         transition: none;
     }
     .note-card:hover .note-media img,
-    .spazio-gallery figure:hover img { transform: none; }
+    .spazio-gallery figure:hover img,
+    .servizi-call:hover,
+    .servizi-call:hover .icon { transform: none; box-shadow: none; }
     .percorso::before,
     .percorso-desc,
     .percorso-meta,
