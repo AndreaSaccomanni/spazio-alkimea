@@ -1139,17 +1139,17 @@ strong { font-weight: 600; }
 .quiet p { margin: 24px auto 0; max-width: 46ch; color: var(--muted); }
 .quiet .quiet-lead { margin-top: 12px; max-width: 30ch; color: var(--bone); font-family: var(--display); font-size: var(--quiet-size); line-height: 1.12; letter-spacing: -.02em; }
 .quiet .actions { margin-top: 30px; display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
-.pt-hero-statement-head {
+.duo-hero-statement-head {
     width: fit-content;
     max-width: 100%;
 }
-.pt-hero-mark {
+.duo-hero-mark {
     display: block;
     width: clamp(100px, 12vw, 150px);
     height: auto;
     margin: 0 auto clamp(24px, 3vw, 34px);
 }
-.pt-hero-title {
+.duo-hero-title {
     margin: 0;
     font-size: clamp(2rem, 4vw, 3.4rem);
     font-weight: 700;
@@ -1157,12 +1157,21 @@ strong { font-weight: 600; }
     letter-spacing: -.028em;
     text-wrap: balance;
 }
-.pt-hero-sub {
+.duo-hero-sub {
     margin: clamp(20px, 2.5vw, 28px) 0 0;
     max-width: 52ch;
     color: var(--muted);
     font-size: clamp(.98rem, .95rem + .18vw, 1.1rem);
     line-height: 1.65;
+}
+.prose .faq { margin: 26px 0 28px; }
+.prose .faq details ul { margin: 0 0 20px; }
+.prose .faq details ul li { font-size: .93rem; }
+.cta-simple p {
+    margin-top: 0;
+    max-width: 46ch;
+    font-size: clamp(1.35rem, 2.4vw, 2rem);
+    line-height: 1.35;
 }
 
 /* --------------------------------------------------------------------------
