@@ -1062,10 +1062,13 @@ strong { font-weight: 600; }
 .service-aside dd { margin: 3px 0 0; font-size: .9rem; }
 .service-main .prose { max-width: 64ch; }
 .service-main section + section { margin-top: clamp(44px, 7vw, 76px); }
-.metodo-content { max-width: 68ch; margin-inline: auto; }
+.metodo-content { max-width: 680px; margin-inline: auto; }
 .metodo-content .prose { max-width: none; }
-.metodo-steps-figure { margin: clamp(36px, 5vw, 56px) 0 0; }
-.metodo-steps-figure img { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); border: 1px solid var(--line); }
+.metodo-content .prose h2 { max-width: 18ch; }
+.metodo-copy section + section { margin-top: clamp(44px, 7vw, 76px); }
+.metodo-steps-block { margin-top: clamp(56px, 9vw, 96px); }
+.metodo-steps-block .prose { margin-bottom: clamp(26px, 4vw, 38px); }
+.metodo-steps-block .prose p { max-width: 54ch; }
 
 .note {
     margin-top: 34px;
