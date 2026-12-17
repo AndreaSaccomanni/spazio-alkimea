@@ -963,9 +963,14 @@ strong { font-weight: 600; }
     display: grid;
     grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) 70px;
     gap: clamp(16px, 3vw, 38px);
-    align-items: start;
+    align-items: center;
 }
-.servizi-hero-side { grid-column: 2 / -1; }
+.servizi-hero-side {
+    grid-column: 2 / -1;
+    justify-self: end;
+    width: 100%;
+    max-width: 58ch;
+}
 .servizi-hero-side p {
     margin: 0;
     max-width: 58ch;
@@ -1390,7 +1395,7 @@ strong { font-weight: 600; }
     .section-head h2 { max-width: 16ch; }
     .spazio-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .servizi-hero-grid { grid-template-columns: 1fr; gap: 30px; }
-    .servizi-hero-side { grid-column: auto; }
+    .servizi-hero-side { grid-column: auto; justify-self: start; }
     .page-hero-media { width: min(100%, 560px); }
     .page-hero-media img { aspect-ratio: 5 / 6; }
     .split-reverse .split-media { order: 0; }
