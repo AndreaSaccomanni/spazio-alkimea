@@ -1062,6 +1062,10 @@ strong { font-weight: 600; }
 .service-aside dd { margin: 3px 0 0; font-size: .9rem; }
 .service-main .prose { max-width: 64ch; }
 .service-main section + section { margin-top: clamp(44px, 7vw, 76px); }
+.metodo-content { max-width: 68ch; margin-inline: auto; }
+.metodo-content .prose { max-width: none; }
+.metodo-steps-figure { margin: clamp(36px, 5vw, 56px) 0 0; }
+.metodo-steps-figure img { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); border: 1px solid var(--line); }
 
 .note {
     margin-top: 34px;
@@ -1809,6 +1813,9 @@ p, li, blockquote, dd { font-family: var(--display); }
     opacity: .15;
     pointer-events: none;
 }
+.cta ::selection { background: var(--ink); color: var(--bone); }
+.page-metodo .cta { padding-block: clamp(68px, 9vw, 124px); }
+.page-metodo .cta::after { top: 50%; bottom: auto; transform: translateY(-50%); }
 
 /* Interior pages */
 .page-hero { color: var(--bone); }
@@ -2421,21 +2428,13 @@ body.page-manifesto {
 .genesi-copy em { font-style: italic; }
 .genesi-copy .termine,
 .genesi-copy p strong { color: var(--gold); }
-.genesi-split {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(150px, 220px);
-    gap: clamp(18px, 3vw, 32px);
-    align-items: start;
-}
-.genesi-split-copy { min-width: 0; }
-.genesi-split-copy p:last-child { margin-bottom: 0; }
-.genesi-side-figure {
-    margin: 0;
-    padding: clamp(12px, 1.8vw, 22px);
+.genesi-inline-figure {
+    margin: 0 0 clamp(24px, 3.4vw, 36px);
+    padding: clamp(14px, 2.4vw, 28px);
     border-radius: var(--radius-sm);
     background: var(--bone);
 }
-.genesi-side-figure img { display: block; width: 100%; height: auto; }
+.genesi-inline-figure img { display: block; width: 100%; height: auto; }
 .brand-evolution {
     display: grid;
     gap: clamp(22px, 3.2vw, 34px);
@@ -2489,8 +2488,6 @@ body.page-manifesto {
     .genesi-toc-label { grid-column: 1 / -1; }
 }
 @media (max-width: 720px) {
-    .genesi-split { grid-template-columns: minmax(0, 1fr) minmax(88px, 30%); gap: 12px; }
-    .genesi-side-figure { padding: 9px; border-radius: 8px; }
     .brand-evolution { padding: 22px 20px; }
     .brand-evolution-step img,
     .brand-evolution-step:first-child img,
