@@ -453,6 +453,7 @@ strong { font-weight: 600; }
     overflow: visible;
 }
 .hero-title { max-width: 11ch; }
+.hero-logo { display: block; width: min(100%, 560px); height: auto; }
 .hero-title .line { display: block; overflow: hidden; padding-bottom: .08em; }
 .hero-title .line > span { display: block; }
 .hero-title em { color: var(--ink); }
@@ -515,8 +516,13 @@ strong { font-weight: 600; }
 .hero-fact + .hero-fact { padding-left: clamp(16px, 3vw, 32px); border-left: 1px solid var(--line); }
 .hero-fact b { font-weight: 500; color: var(--ink); }
 .hero-fact span { color: var(--muted); }
+@media (min-width: 861px) {
+    .hero-facts { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
+    .hero-fact:nth-child(2) { white-space: nowrap; }
+}
 
 /* Hero entrance: the one authored moment. */
+.js .hero-logo { opacity: 0; animation: fadeUp .65s var(--ease-out) .08s forwards; }
 .js .hero-title .line > span {
     transform: translateY(110%);
     animation: lineRise .78s var(--ease-out) forwards;
@@ -1250,7 +1256,8 @@ strong { font-weight: 600; }
     .contact-grid { grid-template-columns: 1fr; }
     .hero-copy { order: 1; }
     .hero-media { order: 2; width: min(100%, 560px); }
-    .hero-media img { aspect-ratio: 5 / 6; }
+    .hero-media img { aspect-ratio: 4 / 5; }
+    .hero-fact { display: block; }
     .manifesto-aside,
     .metodo-intro,
     .service-aside { position: static; }
@@ -1311,7 +1318,7 @@ strong { font-weight: 600; }
 
 @media (max-width: 480px) {
             .hero-title { font-size: clamp(2.65rem, 12.6vw, 3.5rem); }
-    .hero-media img { aspect-ratio: 1 / 1.05; }
+    .hero-media img { aspect-ratio: 4 / 5; }
     .hero-caption { font-size: .7rem; }
     .btn { min-height: 48px; padding: 0 18px; font-size: .88rem; }
     .spazio-gallery { grid-template-columns: 1fr; grid-template-rows: auto; }
@@ -1422,6 +1429,7 @@ html:not(.js) .menu-panel { display: none; }
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     .js .hero-title .line > span,
+    .js .hero-logo,
     .js .hero-lead,
     .js .hero-actions,
     .js .hero-meta,
@@ -1581,7 +1589,9 @@ p, li, blockquote, dd { font-family: var(--display); }
 .manifesto-copy h2 { color: var(--ink); }
 .manifesto-copy h2 em { color: var(--ink); }
 .manifesto-lead { color: var(--ink); }
+.manifesto-lead em { font-style: italic; }
 .manifesto-copy .prose p { color: #555555; }
+.manifesto-copy .prose p strong { color: var(--ink); }
 .principles { border-top-color: rgba(0, 0, 0, .16); }
 .principle h3 { color: var(--ink); font-weight: 600; }
 .principle p { color: #555555; }
@@ -1766,7 +1776,6 @@ p, li, blockquote, dd { font-family: var(--display); }
 .footer-bottom a:hover { color: var(--gold); border-color: var(--gold); }
 
 /* Photography: one monochrome world, amber only in the identity */
-.hero-media img,
 .page-hero-media img,
 .spazio-gallery img,
 .gallery img,
