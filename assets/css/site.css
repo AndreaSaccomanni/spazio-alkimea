@@ -805,7 +805,7 @@ strong { font-weight: 600; }
 .step::before {
     content: "";
     position: absolute;
-    inset: 0 -12px;
+    inset: 0;
     background: linear-gradient(90deg, rgba(253, 197, 91, .14), rgba(253, 197, 91, .03) 65%, transparent);
     opacity: 0;
     pointer-events: none;
@@ -899,7 +899,7 @@ strong { font-weight: 600; }
 .collab::before {
     content: "";
     position: absolute;
-    inset: 0 -12px;
+    inset: 0;
     background: linear-gradient(90deg, rgba(253, 197, 91, .14), rgba(253, 197, 91, .03) 65%, transparent);
     opacity: 0;
     pointer-events: none;
@@ -1099,13 +1099,15 @@ strong { font-weight: 600; }
 }
 
 .quiet {
+    --quiet-size: clamp(.82rem, 5vw, 3.7rem);
     padding-block: clamp(70px, 11vw, 140px);
     text-align: center;
 }
 .quiet .mark-large { width: clamp(100px, 14vw, 170px); margin: 0 auto clamp(28px, 4vw, 42px); color: var(--gold); }
 .quiet h1, .quiet h2 { max-width: 18ch; margin-inline: auto; }
+.quiet h2 { max-width: none; font-size: var(--quiet-size); line-height: 1.08; white-space: nowrap; }
 .quiet p { margin: 24px auto 0; max-width: 46ch; color: var(--muted); }
-.quiet .quiet-lead { margin-top: 20px; max-width: 34ch; color: var(--bone); font-family: var(--display); font-size: clamp(1.5rem, 2.6vw, 2.15rem); line-height: 1.15; letter-spacing: -.02em; }
+.quiet .quiet-lead { margin-top: 12px; max-width: 30ch; color: var(--bone); font-family: var(--display); font-size: var(--quiet-size); line-height: 1.12; letter-spacing: -.02em; }
 .quiet .actions { margin-top: 30px; display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
 
 /* --------------------------------------------------------------------------
