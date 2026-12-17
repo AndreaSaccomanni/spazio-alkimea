@@ -889,7 +889,7 @@ strong { font-weight: 600; }
 .collab {
     position: relative;
     display: grid;
-    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr) auto;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr) 20px;
     gap: clamp(16px, 3vw, 34px);
     align-items: baseline;
     padding: 22px 0;
@@ -926,7 +926,7 @@ strong { font-weight: 600; }
     letter-spacing: -.02em;
     transition: transform .28s var(--ease-out);
 }
-.collab-role { color: var(--muted); font-size: .9rem; transition: color .22s var(--ease); }
+.collab-role { color: var(--gold); font-size: .9rem; transition: color .22s var(--ease); }
 .collab .icon { width: 20px; height: 20px; color: var(--muted); transition: transform .2s var(--ease-out), color .18s var(--ease); }
 .collab:hover .icon { color: var(--gold-ink); }
 .collab:hover .collab-name { color: var(--gold-ink); }
@@ -1775,7 +1775,7 @@ p, li, blockquote, dd { font-family: var(--display); }
 .collab-list { border-top-color: var(--line); }
 .collab { border-bottom-color: var(--line); }
 .collab-name { color: var(--bone); }
-.collab-role { color: var(--muted); }
+.collab-role { color: var(--gold); }
 .collab .icon { color: var(--muted); }
 .collab:hover .collab-name,
 .collab:hover .icon { color: var(--gold); }
@@ -2059,6 +2059,7 @@ li { text-wrap: pretty; }
 .partner-name { font-family: var(--display); font-size: clamp(1.5rem, 2.4vw, 2rem); line-height: 1.04; letter-spacing: -.025em; }
 .partner-role { margin: 0; font-family: var(--ui); font-size: .72rem; line-height: 1.45; letter-spacing: .1em; text-transform: uppercase; color: var(--gold); }
 .partner p { margin: 0; color: var(--muted); font-size: .94rem; }
+.partner .partner-role { color: var(--gold); }
 .partner .partner-link { margin-top: auto; padding-top: 8px; font-size: .8rem; }
 
 @media (max-width: 900px) {
