@@ -1999,7 +1999,7 @@ li { text-wrap: pretty; }
     border-radius: var(--radius);
     text-decoration: none;
 }
-.review-quote { margin: 16px 0 20px; }
+.review-quote { margin: 16px 0 0; }
 .review-quote p {
     margin: 0;
     color: rgba(249, 249, 249, .84);
@@ -2007,21 +2007,6 @@ li { text-wrap: pretty; }
     line-height: 1.68;
 }
 .review-quote p + p { margin-top: .8em; }
-.review-meta {
-    display: flex;
-    align-items: baseline;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 6px 14px;
-    padding-top: 14px;
-    border-top: 1px solid var(--line);
-    font-family: var(--ui);
-    font-size: .66rem;
-    letter-spacing: .1em;
-    text-transform: uppercase;
-}
-.review-author { color: var(--bone); font-weight: 600; }
-.review-date { color: var(--muted); white-space: nowrap; }
 .review-card-maps {
     background: rgba(253, 197, 91, .07);
     border-color: rgba(253, 197, 91, .35);
