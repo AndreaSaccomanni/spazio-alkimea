@@ -2210,6 +2210,90 @@ li { text-wrap: pretty; }
     .manifesto-text { line-height: 1.64; }
 }
 
+/* --------------------------------------------------------------------------
+   Manifesto page — pearl essay, black navbar
+   -------------------------------------------------------------------------- */
+html.page-manifesto-root {
+    background: #f9f9f9;
+    color-scheme: light;
+}
+body.page-manifesto {
+    --manifesto-gold: #a66a00;
+    --ink-3: #231f20;
+    background: #f9f9f9;
+    color: var(--ink-3);
+}
+.page-manifesto .site-header,
+.page-manifesto .site-header.is-scrolled,
+.page-manifesto .site-header.is-solid {
+    background: #000;
+    border-bottom-color: rgba(249, 249, 249, .16);
+}
+.page-manifesto .manifesto-essay {
+    background: #f9f9f9;
+    color: var(--ink-3);
+    padding: clamp(44px, 7vw, 96px) 0 clamp(64px, 9vw, 120px);
+}
+.page-manifesto .manifesto-essay-inner {
+    position: relative;
+    width: min(100% - (var(--gutter) * 2), 840px);
+    padding: clamp(26px, 4.5vw, 54px) clamp(22px, 4.2vw, 52px);
+    border: 1px solid var(--line-dark);
+    border-radius: var(--radius);
+    background: #f9f9f9;
+}
+.page-manifesto .manifesto-essay-inner::before {
+    content: "";
+    position: absolute;
+    top: -1px;
+    left: clamp(22px, 4.2vw, 52px);
+    width: clamp(42px, 5vw, 60px);
+    height: 2px;
+    background: var(--manifesto-gold);
+}
+.page-manifesto .manifesto-title {
+    margin: 0 0 clamp(28px, 4.5vw, 46px);
+    color: #000;
+    font-family: var(--display);
+    font-size: clamp(.92rem, 5.4vw, 3.75rem);
+    font-weight: 300;
+    line-height: 1.08;
+    letter-spacing: -.02em;
+    white-space: nowrap;
+}
+.page-manifesto .manifesto-title strong {
+    color: var(--manifesto-gold);
+    font-weight: 700;
+}
+.page-manifesto .manifesto-text {
+    color: var(--ink-3);
+    font-size: clamp(1.04rem, .98rem + .28vw, 1.22rem);
+    line-height: 1.72;
+    text-align: justify;
+    text-align-last: left;
+    text-justify: inter-word;
+    -webkit-hyphens: auto;
+    hyphens: auto;
+    hyphenate-limit-chars: 8 4 3;
+}
+.page-manifesto .manifesto-text p {
+    margin: 0 0 1.55em;
+    max-width: none;
+}
+.page-manifesto .manifesto-text p:last-child { margin-bottom: 0; }
+@media (max-width: 600px) {
+    .page-manifesto .manifesto-essay { padding: 36px 0 56px; }
+    .page-manifesto .manifesto-text { line-height: 1.68; }
+}
+@media (max-width: 340px) {
+    .page-manifesto .manifesto-essay-inner {
+        padding-left: clamp(16px, 5.2vw, 22px);
+        padding-right: clamp(16px, 5.2vw, 22px);
+    }
+    .page-manifesto .manifesto-essay-inner::before { left: clamp(16px, 5.2vw, 22px); }
+    .page-manifesto .manifesto-text { hyphenate-limit-chars: 6 3 3; }
+}
+
 /* Footer compatto — link di Esplora e Percorsi su due colonne */
 .site-footer {
     padding: clamp(36px, 5vw, 64px) 0 20px;
