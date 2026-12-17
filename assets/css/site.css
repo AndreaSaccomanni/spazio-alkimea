@@ -1831,17 +1831,17 @@ p, li, blockquote, dd { font-family: var(--display); }
 .cta::after {
     content: "";
     position: absolute;
-    right: 7%;
-    bottom: 7%;
+    top: 50%;
+    right: max(var(--gutter), calc((100% - 980px) / 2));
     width: min(380px, 34vw);
     aspect-ratio: 640 / 601;
     background: url("../img/mark-pearl.png") center / contain no-repeat;
     opacity: .15;
+    transform: translateY(-50%);
     pointer-events: none;
 }
 .cta ::selection { background: var(--ink); color: var(--bone); }
 .page-metodo .cta { padding-block: clamp(68px, 9vw, 124px); }
-.page-metodo .cta::after { top: 50%; bottom: auto; transform: translateY(-50%); }
 
 /* Interior pages */
 .page-hero { color: var(--bone); }
