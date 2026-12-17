@@ -1062,7 +1062,7 @@ strong { font-weight: 600; }
 .service-aside dd { margin: 3px 0 0; font-size: .9rem; }
 .service-main .prose { max-width: 64ch; }
 .service-main section + section { margin-top: clamp(44px, 7vw, 76px); }
-.metodo-content { max-width: 680px; margin-inline: auto; }
+.metodo-content { min-width: 0; max-width: 680px; margin-inline: 0; }
 .metodo-content .prose { max-width: none; }
 .metodo-content .prose h2 { max-width: 18ch; }
 .metodo-copy section + section { margin-top: clamp(44px, 7vw, 76px); }
@@ -1960,6 +1960,7 @@ li { text-wrap: pretty; }
     gap: clamp(30px, 6vw, 82px);
     align-items: start;
 }
+.metodo-layout { grid-template-columns: minmax(170px, 230px) minmax(0, 680px); }
 .longform-aside {
     position: sticky;
     top: calc(var(--header-h) + 28px);
@@ -2479,6 +2480,8 @@ body.page-manifesto {
 .genesi-copy .link-row { margin-top: clamp(32px, 4vw, 44px); }
 
 @media (max-width: 900px) {
+    .metodo-aside { position: static; order: 0; }
+    .metodo-aside dl { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 22px; }
     .genesi-aside { display: block; }
     .genesi-aside > img { width: 58px; margin-bottom: 18px; }
     .genesi-toc {
@@ -2497,6 +2500,7 @@ body.page-manifesto {
     .brand-evolution-step:last-child img { width: 100%; }
 }
 @media (max-width: 520px) {
+    .metodo-aside dl { grid-template-columns: 1fr; }
     .genesi-toc { grid-template-columns: 1fr; }
     .genesi-name-parts > div { grid-template-columns: 3.5rem minmax(0, 1fr); }
 }
