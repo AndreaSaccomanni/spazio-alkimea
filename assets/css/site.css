@@ -47,8 +47,8 @@
     --ink: #000000;           /* Nero */
     --ink-2: #0a0a0a;
     --ink-3: #231f20;         /* nero logo */
-    --muted: #bdbdbd;         /* testo secondario su nero */
-    --muted-dark: #555555;    /* testo secondario su perla */
+    --muted: #f9f9f9;         /* testo secondario su nero */
+    --muted-dark: #000000;    /* testo secondario su perla */
     --gold: #fdc55b;          /* Giallo Ambra */
     --gold-bright: #fdc55b;
     --gold-soft: #fde2ae;
@@ -158,9 +158,9 @@ strong { font-weight: 600; }
     --focus: var(--gold-soft);
     --line: var(--line-dark);
     --line-strong: var(--line-dark-strong);
-    --muted: var(--muted-dark);
+    --muted: var(--bone);
 }
-.section-bone-2 { background: var(--bone-2); }
+.section-bone-2 { background: var(--bone-2); color: var(--ink); --muted: #000000; }
 
 .section-dark ::selection,
 .site-footer ::selection { background: var(--gold-bright); color: var(--ink); }
@@ -768,7 +768,7 @@ strong { font-weight: 600; }
     font-size: .7rem;
     letter-spacing: .1em;
     text-transform: uppercase;
-    color: rgba(244, 238, 228, .9);
+    color: #f9f9f9;
     background: rgba(24, 20, 16, .55);
     -webkit-backdrop-filter: blur(6px);
     backdrop-filter: blur(6px);
@@ -1090,7 +1090,7 @@ strong { font-weight: 600; }
     line-height: 1;
     letter-spacing: .03em;
     font-variant-numeric: tabular-nums;
-    color: rgba(249, 249, 249, .86);
+    color: #f9f9f9;
     white-space: nowrap;
 }
 .video-audio {
@@ -1458,7 +1458,7 @@ strong { font-weight: 600; }
 .contact-card {
     background: var(--bone-2);
     color: var(--ink);
-    --muted: #5d5348;
+    --muted: #000000;
     --line: rgba(27, 23, 19, .16);
     --line-strong: rgba(27, 23, 19, .3);
     --gold-ink: #7a4f12;
@@ -1495,7 +1495,7 @@ strong { font-weight: 600; }
     background: #000;
     color: var(--bone);
     border: 1px solid var(--gold);
-    --muted: rgba(249, 249, 249, .68);
+    --muted: #f9f9f9;
     --line: rgba(249, 249, 249, .16);
     --line-strong: rgba(249, 249, 249, .32);
     --gold-ink: var(--gold);
@@ -1529,7 +1529,7 @@ strong { font-weight: 600; }
 }
 .page-contatti .contatti-tempo-card p {
     margin: 0;
-    color: #4f4a44;
+    color: #000000;
     font-size: clamp(.98rem, .95rem + .18vw, 1.08rem);
     line-height: 1.65;
 }
@@ -1785,13 +1785,13 @@ html:not(.js) .menu-panel { display: none; }
 
 @media (prefers-contrast: more) {
     :root {
-        --muted: #e6e6e6;
+        --muted: #f9f9f9;
         --line: rgba(249, 249, 249, .45);
         --line-strong: rgba(249, 249, 249, .65);
     }
-    .section-dark { --muted: #e6e6e6; --line: rgba(249, 249, 249, .45); }
+    .section-dark { --muted: #f9f9f9; --line: rgba(249, 249, 249, .45); }
     .manifesto, .contact-card {
-        --muted: #222222;
+        --muted: #000000;
         --line: rgba(0, 0, 0, .4);
         --line-strong: rgba(0, 0, 0, .55);
     }
@@ -1974,28 +1974,28 @@ p, li, blockquote, dd { font-family: var(--display); }
 .manifesto {
     background: var(--bone);
     color: var(--ink);
-    --muted: #555555;
+    --muted: #000000;
     --line: rgba(0, 0, 0, .16);
     --line-strong: rgba(0, 0, 0, .32);
     --gold-ink: #000000;
     --focus: #000000;
 }
-.manifesto-aside p { color: #555555; }
+.manifesto-aside p { color: #000000; }
 .manifesto-copy h2 { color: var(--ink); }
 .manifesto-copy h2 em { color: var(--ink); }
 .manifesto-lead { color: var(--ink); }
 .manifesto-lead em { font-style: italic; }
-.manifesto-copy .prose p { color: #555555; }
+.manifesto-copy .prose p { color: #000000; }
 .manifesto-copy .prose p strong { color: var(--ink); }
 .principles { border-top-color: rgba(0, 0, 0, .16); }
 .principle h3 { color: var(--ink); font-weight: 600; }
-.principle p { color: #555555; }
+.principle p { color: #000000; }
 
 /* Sections, lists */
 .section-dark {
     background: #000;
     color: var(--bone);
-    --muted: var(--muted);
+    --muted: var(--bone);
     --line: rgba(249, 249, 249, .18);
     --line-strong: rgba(249, 249, 249, .38);
     --gold-ink: var(--gold);
@@ -2137,17 +2137,17 @@ p, li, blockquote, dd { font-family: var(--display); }
 .contact-card {
     background: var(--bone);
     color: var(--ink);
-    --muted: #555555;
+    --muted: #000000;
     --line: rgba(0, 0, 0, .16);
     --line-strong: rgba(0, 0, 0, .32);
     --gold-ink: #000000;
     --focus: #000000;
 }
 .contact-card h2 { color: var(--ink); }
-.contact-card p { color: #555555; }
-.contact-card li { color: #555555; }
-.contact-card li::before { color: #555555; }
-.contact-card .note { border-top-color: var(--gold); color: #555555; }
+.contact-card p { color: #000000; }
+.contact-card li { color: #000000; }
+.contact-card li::before { color: #000000; }
+.contact-card .note { border-top-color: var(--gold); color: #000000; }
 .contact-card .note strong { color: var(--ink); }
 
 /* Footer */
@@ -2342,7 +2342,7 @@ li { text-wrap: pretty; }
 .review-quote { margin: 16px 0 0; flex: 1 0 auto; }
 .review-text {
     margin: 0;
-    color: rgba(249, 249, 249, .84);
+    color: #f9f9f9;
     font-size: .95rem;
     line-height: 1.68;
 }
@@ -2398,7 +2398,7 @@ li { text-wrap: pretty; }
     margin-inline: auto;
 }
 .manifesto-text {
-    color: rgba(249, 249, 249, .88);
+    color: #f9f9f9;
     font-weight: 400;
     font-size: clamp(1.06rem, 1rem + .32vw, 1.28rem);
     line-height: 1.68;
@@ -2722,7 +2722,7 @@ body.page-manifesto {
     font-weight: 600;
     letter-spacing: .18em;
     text-transform: uppercase;
-    color: #4f4a3c;
+    color: #000000;
     text-align: center;
 }
 .brand-evolution-step img { display: block; width: auto; max-width: 100%; height: auto; }
@@ -3050,7 +3050,7 @@ body.page-collaborazioni {
 .collab-premise {
     margin: clamp(24px, 3.4vw, 38px) 0 0;
     max-width: 72ch;
-    color: #4c4845;
+    color: #000000;
     font-size: clamp(1rem, .96rem + .22vw, 1.14rem);
     line-height: 1.74;
     text-wrap: pretty;
@@ -3103,7 +3103,7 @@ body.page-collaborazioni {
     font-weight: 600;
 }
 .page-collaborazioni .partner p:not(.partner-role) {
-    color: #57524e;
+    color: #000000;
     font-size: .95rem;
     line-height: 1.68;
 }
@@ -3135,7 +3135,7 @@ body.page-collaborazioni {
 }
 .page-collaborazioni .partner-contact .partner-name { color: var(--bone); }
 .page-collaborazioni .partner-contact .partner-role { color: var(--gold); }
-.page-collaborazioni .partner-contact p:not(.partner-role) { color: #bdb8b1; }
+.page-collaborazioni .partner-contact p:not(.partner-role) { color: #f9f9f9; }
 .partner-contact-actions {
     margin-top: auto;
     padding-top: 10px;
@@ -3298,7 +3298,7 @@ body.page-chi-sono {
 .page-chi-sono .page-hero { color: var(--ink-3); }
 .page-chi-sono .page-hero .display,
 .page-chi-sono .page-hero .display em { color: var(--ink); }
-.page-chi-sono .page-hero .lead { color: #4c4845; }
+.page-chi-sono .page-hero .lead { color: #000000; }
 .page-chi-sono .chi-sono-hero-chapter .genesi-chapter h2 {
     display: block;
     margin: 0 0 18px;
@@ -3312,7 +3312,7 @@ body.page-chi-sono {
 .page-chi-sono .chi-sono-hero-chapter p {
     margin: 0 0 1em;
     max-width: 52ch;
-    color: #4c4845;
+    color: #000000;
     font-size: clamp(.98rem, .95rem + .18vw, 1.08rem);
     font-weight: 700;
     line-height: 1.62;
@@ -3320,15 +3320,15 @@ body.page-chi-sono {
 }
 .page-chi-sono .chi-sono-hero-chapter p:last-child { margin-bottom: 0; }
 .page-chi-sono .page-hero-media .caption {
-    color: #5a5550;
+    color: #000000;
     border-top-color: rgba(35, 31, 32, .16);
 }
 .page-chi-sono .longform-copy h2 { color: var(--ink); font-weight: 700; }
 .page-chi-sono .longform-copy .genesi-chapter h2 { display: block; }
 .page-chi-sono .chapter-num { display: inline; margin-right: 12px; }
-.page-chi-sono .longform-copy p { color: #4c4845; }
+.page-chi-sono .longform-copy p { color: #000000; }
 .page-chi-sono .genesi-toc-label { color: var(--ink-3); font-weight: 700; }
-.page-chi-sono .genesi-toc a { color: #5a5550; font-weight: 700; }
+.page-chi-sono .genesi-toc a { color: #000000; font-weight: 700; }
 .page-chi-sono .genesi-toc a:hover { color: var(--ink); }
 .page-chi-sono .genesi-toc a span,
 .page-chi-sono .chapter-num { color: var(--gold); }
