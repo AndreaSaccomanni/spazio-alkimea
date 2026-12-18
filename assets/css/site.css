@@ -3036,19 +3036,21 @@ body.page-collaborazioni {
 }
 .collab-hero-grid {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-columns: minmax(0, 72ch) minmax(0, 1fr);
     align-items: center;
-    gap: clamp(28px, 6vw, 84px);
+    gap: 0;
 }
 .collab-hero-copy { min-width: 0; }
 .collab-hero-aside {
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-self: center;
+    width: 100%;
     text-align: center;
 }
 .collab-hero-aside .mark-large {
-    width: clamp(90px, 12vw, 150px);
+    width: clamp(160px, 17vw, 220px);
     height: auto;
 }
 .collab-hero-aside p {
@@ -3216,14 +3218,16 @@ body.page-collaborazioni {
     }
     .page-collaborazioni .partner-contact-link:hover .icon { color: var(--ink); }
 }
+@media (max-width: 1000px) {
+    .collab-hero-grid { grid-template-columns: 1fr; gap: 28px; }
+}
 @media (max-width: 900px) {
     .page-collaborazioni .partner-grid { grid-template-columns: 1fr; }
-    .collab-hero-grid { grid-template-columns: 1fr; gap: 28px; }
 }
 @media (max-width: 560px) {
     .collab-hero { padding-top: 44px; }
     .collab-hero-grid { gap: 26px; }
-    .collab-hero-aside .mark-large { width: 72px; }
+    .collab-hero-aside .mark-large { width: 96px; }
     .collab-hero h1 { font-size: clamp(2rem, 8.4vw, 2.7rem); }
     .collab-premise {
         font-size: 1rem;
