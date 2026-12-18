@@ -1479,6 +1479,65 @@ strong { font-weight: 600; }
 }
 .contact-card .note { margin-top: 26px; }
 
+/* Contatti — intro, card scura e card bianca a tutta larghezza */
+.page-contatti .contatti-hero-copy {
+    margin-top: clamp(20px, 2.6vw, 28px);
+    max-width: 62ch;
+    display: grid;
+    gap: 14px;
+    color: var(--muted);
+    font-size: clamp(1rem, .96rem + .2vw, 1.1rem);
+    line-height: 1.65;
+}
+.page-contatti .contatti-hero-copy p { margin: 0; }
+.page-contatti .contatti-hero-copy p:first-child { color: var(--bone); }
+.page-contatti .contact-card {
+    background: #000;
+    color: var(--bone);
+    border: 1px solid var(--gold);
+    --muted: rgba(249, 249, 249, .68);
+    --line: rgba(249, 249, 249, .16);
+    --line-strong: rgba(249, 249, 249, .32);
+    --gold-ink: var(--gold);
+    --focus: var(--gold);
+}
+.page-contatti .contact-card h2 { color: var(--bone); }
+.page-contatti .contact-card p,
+.page-contatti .contact-card li { color: var(--muted); }
+.page-contatti .contact-card li::before { color: var(--gold); }
+.page-contatti .contact-card .note { border-top-color: var(--gold); color: var(--muted); }
+.page-contatti .contact-card .note strong { color: var(--bone); }
+.page-contatti .contatti-dove-copy { max-width: 66ch; }
+.page-contatti .contatti-dove-copy .prose { margin-top: 24px; }
+.page-contatti .contatti-dove-copy .prose p { color: var(--muted); }
+.page-contatti .contatti-tempo-card {
+    margin-top: clamp(34px, 5vw, 56px);
+    width: 100%;
+    background: #f9f9f9;
+    color: var(--ink);
+    border: 1px solid var(--gold);
+    border-radius: var(--radius);
+    padding: clamp(26px, 4.4vw, 54px);
+}
+.page-contatti .contatti-tempo-card h3 {
+    margin: 0 0 clamp(18px, 2.4vw, 26px);
+    color: var(--ink);
+    font-size: clamp(1.9rem, 3.2vw, 2.9rem);
+    line-height: 1.05;
+    letter-spacing: -.025em;
+}
+.page-contatti .contatti-tempo-card .prose {
+    max-width: none;
+    display: grid;
+    gap: 14px;
+}
+.page-contatti .contatti-tempo-card p {
+    margin: 0;
+    color: #4f4a44;
+    font-size: clamp(.98rem, .95rem + .18vw, 1.08rem);
+    line-height: 1.65;
+}
+
 /* --------------------------------------------------------------------------
    Footer
    -------------------------------------------------------------------------- */
@@ -1713,14 +1772,6 @@ html:not(.js) .menu-panel { display: none; }
 @media (max-width: 1220px) {
     html:not(.js) .header-inner { flex-wrap: wrap; padding-block: 10px; }
     html:not(.js) .main-nav { display: flex; order: 3; width: 100%; margin: 0; flex-wrap: wrap; gap: 8px 20px; }
-}
-
-/* The contact page photograph keeps the same treatment as other media. */
-.contact-photo img {
-    width: 100%;
-    aspect-ratio: 4 / 5;
-    object-fit: cover;
-    border-radius: var(--radius);
 }
 
 /* --------------------------------------------------------------------------
