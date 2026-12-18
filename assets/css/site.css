@@ -3330,12 +3330,14 @@ body.page-chi-sono {
     justify-content: space-between;
     align-items: flex-start;
     flex-wrap: wrap;
-    gap: 4px 12px;
+    gap: 4px 14px;
     margin-top: 11px;
     padding-top: 10px;
     border-top: 1px solid rgba(35, 31, 32, .16);
+    font-family: var(--ui);
     font-size: .72rem;
-    line-height: 1.35;
+    font-weight: 400;
+    line-height: 1.65;
     letter-spacing: .09em;
     text-transform: uppercase;
     color: #000000;
@@ -3346,13 +3348,6 @@ body.page-chi-sono {
 .page-chi-sono .chi-sono-pair-media .caption .caption-right {
     margin-left: auto;
     text-align: right;
-}
-.page-chi-sono .chi-sono-pair-media .caption {
-    gap: 3px 8px;
-    margin-top: 8px;
-    padding-top: 8px;
-    font-size: .62rem;
-    letter-spacing: .06em;
 }
 .page-chi-sono .longform-grid { grid-template-columns: minmax(0, 1fr); }
 .page-chi-sono .longform-copy h2 { color: var(--ink); font-weight: 700; }
@@ -3386,15 +3381,15 @@ body.page-chi-sono {
 .page-chi-sono .chi-sono-pair-media {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 12px;
+    gap: 16px;
     align-items: start;
-    justify-self: center;
-    width: calc(50% - 6px);
+    justify-self: stretch;
+    width: 100%;
 }
 .page-chi-sono .chi-sono-pair-media figure { margin: 0; }
 .page-chi-sono .chi-sono-pair-media img {
     display: block;
-    width: 100%;
+    width: calc(50% - 6px);
     aspect-ratio: 3 / 4;
     object-fit: cover;
     object-position: center;
@@ -3413,8 +3408,9 @@ body.page-chi-sono {
         margin-bottom: 26px;
     }
     .page-chi-sono .chi-sono-split-media { width: min(100%, 560px); }
-    .page-chi-sono .chi-sono-pair-media { width: calc(50% - 6px); }
+    .page-chi-sono .chi-sono-pair-media { width: calc(50% - 6px); justify-self: center; }
     .page-chi-sono .chi-sono-split-media img { aspect-ratio: 5 / 6; }
+    .page-chi-sono .chi-sono-pair-media img { width: 100%; }
     .page-chi-sono .chi-sono-split-copy { grid-column: 1; grid-row: auto; order: 2; }
 }
 @media (max-width: 620px) {
