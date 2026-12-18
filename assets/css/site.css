@@ -2597,7 +2597,7 @@ body.page-manifesto {
     line-height: .98;
     color: var(--bone);
 }
-.workshop-hero h1 em { color: var(--gold); font-weight: 600; }
+.workshop-hero h1 em { color: var(--gold); font-weight: 700; }
 .workshop-premise {
     padding-block: clamp(44px, 6.5vw, 78px);
     border-block: 1px solid var(--line);
@@ -2617,7 +2617,7 @@ body.page-manifesto {
     letter-spacing: -.028em;
     color: var(--bone);
 }
-.workshop-premise h2 em { color: var(--gold); font-weight: 600; }
+.workshop-premise h2 em { color: var(--gold); font-weight: 700; }
 .workshop-premise-copy p {
     color: var(--muted);
     font-size: clamp(.98rem, .95rem + .15vw, 1.05rem);
@@ -2641,6 +2641,8 @@ body.page-manifesto {
     border-top: 1px solid var(--line);
     padding-top: 18px;
 }
+.workshop-toc .genesi-toc-label,
+.workshop-toc a span { font-weight: 700; }
 .workshop-main { min-width: 0; }
 .workshop-faq { border-top: 1px solid var(--line); }
 .workshop-faq details { border-bottom: 1px solid var(--line); }
