@@ -1083,6 +1083,14 @@ strong { font-weight: 600; }
     font-weight: 500;
 }
 .service-aside dd { margin: 3px 0 0; font-size: .9rem; }
+.service-aside .aside-note {
+    margin: 18px 0 0;
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: .88rem;
+    line-height: 1.55;
+}
 .service-main .prose { max-width: 64ch; }
 .service-main section + section { margin-top: clamp(44px, 7vw, 76px); }
 .metodo-content { min-width: 0; max-width: 680px; margin-inline: 0; }
@@ -1167,7 +1175,8 @@ strong { font-weight: 600; }
 .prose .faq { margin: 26px 0 28px; }
 .prose .faq details ul { margin: 0 0 20px; }
 .prose .faq details ul li { font-size: .93rem; }
-.page-coaching-online .page-hero .display { font-size: clamp(2.5rem, 5.6vw, 4.4rem); }
+.page-coaching-online .page-hero .display,
+.page-meditazione .page-hero .display { font-size: clamp(2.5rem, 5.6vw, 4.4rem); }
 
 /* --------------------------------------------------------------------------
    Diario page
