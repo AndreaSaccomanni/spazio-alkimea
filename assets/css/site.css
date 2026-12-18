@@ -3296,6 +3296,7 @@ body.page-chi-sono {
 }
 .page-chi-sono .site-header.is-scrolled { box-shadow: none; }
 .page-chi-sono .page-hero { color: var(--ink-3); }
+.page-chi-sono .page-hero-grid { gap: clamp(24px, 2.8vw, 36px); }
 .page-chi-sono .page-hero .display,
 .page-chi-sono .page-hero .display em { color: var(--ink); }
 .page-chi-sono .page-hero .lead { color: #000000; }
@@ -3311,10 +3312,10 @@ body.page-chi-sono {
 }
 .page-chi-sono .chi-sono-hero-chapter p {
     margin: 0 0 1em;
-    max-width: 52ch;
+    max-width: none;
     color: #000000;
     font-size: clamp(.98rem, .95rem + .18vw, 1.08rem);
-    font-weight: 700;
+    font-weight: 400;
     line-height: 1.62;
     text-wrap: pretty;
 }
@@ -3323,15 +3324,42 @@ body.page-chi-sono {
     color: #000000;
     border-top-color: rgba(35, 31, 32, .16);
 }
+.page-chi-sono .longform-grid { grid-template-columns: minmax(0, 1fr); }
 .page-chi-sono .longform-copy h2 { color: var(--ink); font-weight: 700; }
 .page-chi-sono .longform-copy .genesi-chapter h2 { display: block; }
 .page-chi-sono .chapter-num { display: inline; margin-right: 12px; }
 .page-chi-sono .longform-copy p { color: #000000; }
-.page-chi-sono .genesi-toc-label { color: var(--ink-3); font-weight: 700; }
-.page-chi-sono .genesi-toc a { color: #000000; font-weight: 700; }
-.page-chi-sono .genesi-toc a:hover { color: var(--ink); }
-.page-chi-sono .genesi-toc a span,
+.page-chi-sono .chi-sono-title-line { display: inline-block; white-space: nowrap; }
+.page-chi-sono .chi-sono-educazione {
+    display: grid;
+    grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr);
+    column-gap: clamp(24px, 2.8vw, 36px);
+    align-items: start;
+}
+.page-chi-sono .chi-sono-educazione h2 { grid-column: 1 / -1; }
+.page-chi-sono .chi-sono-educazione-copy { min-width: 0; }
+.page-chi-sono .chi-sono-educazione-media { margin: 0; }
+.page-chi-sono .chi-sono-educazione-media img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: var(--radius);
+}
 .page-chi-sono .chapter-num { color: var(--gold); }
-@media (max-width: 900px) {
-    .page-chi-sono .genesi-toc { border-top-color: rgba(35, 31, 32, .14); }
+@media (max-width: 860px) {
+    .page-chi-sono .chi-sono-educazione { grid-template-columns: 1fr; }
+    .page-chi-sono .chi-sono-educazione h2 { order: 0; }
+    .page-chi-sono .chi-sono-educazione-media {
+        order: 1;
+        width: min(100%, 560px);
+        margin-bottom: 26px;
+    }
+    .page-chi-sono .chi-sono-educazione-media img { aspect-ratio: 5 / 6; }
+    .page-chi-sono .chi-sono-educazione-copy { order: 2; }
+}
+@media (max-width: 620px) {
+    .page-chi-sono .longform-copy .chi-sono-educazione h2 {
+        font-size: clamp(1.1rem, 6.5vw, 2.55rem);
+    }
 }
