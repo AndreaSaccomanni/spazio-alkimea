@@ -588,7 +588,7 @@ strong { font-weight: 600; }
     text-align: center;
 }
 .manifesto-aside .mark-large { width: clamp(90px, 12vw, 150px); color: var(--gold); }
-.manifesto-aside p { margin-top: 18px; font-size: .82rem; color: var(--muted); max-width: 24ch; }
+.manifesto-aside p { margin-top: 18px; font-family: var(--ui); font-weight: 200; font-size: .82rem; letter-spacing: .01em; color: var(--muted); max-width: 24ch; }
 .manifesto-copy h2 { max-width: 13ch; }
 .manifesto-copy h2 em { color: var(--gold-ink); }
 .manifesto-lead {
@@ -1282,13 +1282,20 @@ strong { font-weight: 600; }
     --quiet-size: clamp(.82rem, 5vw, 3.7rem);
     padding-block: clamp(70px, 11vw, 140px);
     text-align: center;
+    background: var(--gold);
+    color: var(--ink);
 }
-.quiet .mark-large { width: clamp(100px, 14vw, 170px); margin: 0 auto clamp(28px, 4vw, 42px); color: var(--gold); }
-.quiet h1, .quiet h2 { max-width: 18ch; margin-inline: auto; }
+.quiet .mark-large { width: clamp(100px, 14vw, 170px); margin: 0 auto clamp(28px, 4vw, 42px); color: var(--ink); }
+.quiet h1, .quiet h2 { max-width: 18ch; margin-inline: auto; color: var(--ink); }
 .quiet h2 { max-width: none; font-size: var(--quiet-size); line-height: 1.08; white-space: nowrap; }
-.quiet p { margin: 24px auto 0; max-width: 46ch; color: var(--muted); }
-.quiet .quiet-lead { margin-top: 12px; max-width: 30ch; color: var(--bone); font-family: var(--display); font-size: var(--quiet-size); line-height: 1.12; letter-spacing: -.02em; }
+.quiet p { margin: 24px auto 0; max-width: 46ch; color: #231f20; }
+.quiet .quiet-lead { margin-top: 12px; max-width: 30ch; color: var(--ink); font-family: var(--display); font-size: var(--quiet-size); line-height: 1.12; letter-spacing: -.02em; }
 .quiet .actions { margin-top: 30px; display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; }
+.quiet .btn-primary { background: var(--ink); color: var(--bone); }
+.quiet .btn-primary:hover { background: #231f20; color: var(--bone); }
+.quiet .btn-outline { border-color: rgba(0, 0, 0, .42); color: var(--ink); }
+.quiet .btn-outline:hover { border-color: var(--ink); background: rgba(0, 0, 0, .06); color: var(--ink); }
+.quiet ::selection { background: var(--ink); color: var(--bone); }
 .duo-hero-statement-head {
     width: fit-content;
     max-width: 100%;
@@ -2103,8 +2110,8 @@ p, li, blockquote, dd { font-family: var(--display); }
 .pullquote { border-color: var(--line); }
 .pullquote p { color: var(--bone); }
 .pullquote cite { color: var(--gold); }
-.quiet h1, .quiet h2 { color: var(--bone); }
-.quiet p { color: var(--muted); }
+.quiet h1, .quiet h2 { color: var(--ink); }
+.quiet p { color: #231f20; }
 .faq { border-top-color: var(--line); }
 .faq details { border-bottom-color: var(--line); }
 .faq summary { color: var(--bone); }
@@ -3027,15 +3034,31 @@ body.page-collaborazioni {
 .collab-hero {
     padding: clamp(52px, 8vw, 104px) 0 clamp(30px, 4.6vw, 54px);
 }
-.collab-hero-head {
+.collab-hero-grid {
     display: grid;
-    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr) auto;
     align-items: center;
-    gap: clamp(16px, 2.8vw, 36px);
+    gap: clamp(28px, 6vw, 84px);
 }
-.collab-hero-mark {
-    width: clamp(56px, 8.2vw, 108px);
+.collab-hero-copy { min-width: 0; }
+.collab-hero-aside {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.collab-hero-aside .mark-large {
+    width: clamp(90px, 12vw, 150px);
     height: auto;
+}
+.collab-hero-aside p {
+    margin: 18px 0 0;
+    font-family: var(--ui);
+    font-weight: 200;
+    font-size: .82rem;
+    letter-spacing: .01em;
+    color: #000000;
+    white-space: nowrap;
 }
 .collab-hero h1 {
     margin: 0;
@@ -3048,7 +3071,7 @@ body.page-collaborazioni {
     text-wrap: balance;
 }
 .collab-premise {
-    margin: clamp(24px, 3.4vw, 38px) 0 0;
+    margin: clamp(20px, 2.8vw, 32px) 0 0;
     max-width: 72ch;
     color: #000000;
     font-size: clamp(1rem, .96rem + .22vw, 1.14rem);
@@ -3195,17 +3218,12 @@ body.page-collaborazioni {
 }
 @media (max-width: 900px) {
     .page-collaborazioni .partner-grid { grid-template-columns: 1fr; }
+    .collab-hero-grid { grid-template-columns: 1fr; gap: 28px; }
 }
 @media (max-width: 560px) {
     .collab-hero { padding-top: 44px; }
-    .collab-hero-head {
-        align-items: start;
-        gap: 14px;
-    }
-    .collab-hero-mark {
-        width: 48px;
-        margin-top: 4px;
-    }
+    .collab-hero-grid { gap: 26px; }
+    .collab-hero-aside .mark-large { width: 72px; }
     .collab-hero h1 { font-size: clamp(2rem, 8.4vw, 2.7rem); }
     .collab-premise {
         font-size: 1rem;
