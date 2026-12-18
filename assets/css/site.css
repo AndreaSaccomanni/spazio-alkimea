@@ -3303,13 +3303,15 @@ body.page-chi-sono {
     color: #5a5550;
     border-top-color: rgba(35, 31, 32, .16);
 }
-.page-chi-sono .longform-copy h2 { color: var(--ink); }
+.page-chi-sono .longform-copy h2 { color: var(--ink); font-weight: 700; }
+.page-chi-sono .longform-copy .genesi-chapter h2 { display: block; }
+.page-chi-sono .chapter-num { display: inline; margin-right: 12px; }
 .page-chi-sono .longform-copy p { color: #4c4845; }
-.page-chi-sono .genesi-toc-label { color: var(--ink-3); }
-.page-chi-sono .genesi-toc a { color: #5a5550; }
+.page-chi-sono .genesi-toc-label { color: var(--ink-3); font-weight: 700; }
+.page-chi-sono .genesi-toc a { color: #5a5550; font-weight: 700; }
 .page-chi-sono .genesi-toc a:hover { color: var(--ink); }
 .page-chi-sono .genesi-toc a span,
-.page-chi-sono .chapter-num { color: #5a5550; }
+.page-chi-sono .chapter-num { color: var(--gold); }
 @media (max-width: 900px) {
     .page-chi-sono .genesi-toc { border-top-color: rgba(35, 31, 32, .14); }
 }
