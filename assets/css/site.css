@@ -2594,10 +2594,11 @@ body.page-manifesto {
 .workshop-hero h1 {
     margin-inline: auto;
     font-size: clamp(2.7rem, 6.4vw, 5.2rem);
+    font-weight: 700;
     line-height: .98;
     color: var(--bone);
 }
-.workshop-hero h1 em { color: var(--gold); font-weight: 700; }
+.workshop-hero h1 em { color: var(--bone); font-weight: 700; }
 .workshop-premise {
     padding-block: clamp(44px, 6.5vw, 78px);
     border-block: 1px solid var(--line);
@@ -2617,7 +2618,7 @@ body.page-manifesto {
     letter-spacing: -.028em;
     color: var(--bone);
 }
-.workshop-premise h2 em { color: var(--gold); font-weight: 700; }
+.workshop-premise h2 em { color: var(--bone); font-weight: 700; }
 .workshop-premise-copy p {
     color: var(--muted);
     font-size: clamp(.98rem, .95rem + .15vw, 1.05rem);
