@@ -2898,12 +2898,13 @@ body.page-collaborazioni {
 .page-collaborazioni .partner-name {
     color: var(--ink);
     font-size: clamp(1.45rem, 2.15vw, 1.95rem);
+    font-weight: 700;
     line-height: 1.06;
     letter-spacing: -.025em;
 }
 .page-collaborazioni .partner-role {
     margin: 0;
-    color: #7a4f12;
+    color: var(--gold);
     font-size: .7rem;
     line-height: 1.5;
     letter-spacing: .12em;
@@ -2984,7 +2985,7 @@ body.page-collaborazioni {
     }
     .page-collaborazioni .partner:hover::before { transform: scaleX(1); }
     .page-collaborazioni .partner-link:hover {
-        color: #7a4f12;
+        color: var(--ink);
         border-color: var(--gold);
     }
     .page-collaborazioni .partner-link:hover .icon { transform: translate(3px, -3px); }
@@ -3031,4 +3032,51 @@ body.page-collaborazioni {
     .page-collaborazioni .partner-contact-link:hover { transform: none; box-shadow: none; }
     .page-collaborazioni .partner:hover::before { transform: none; }
     .page-collaborazioni .partner-link:hover .icon { transform: none; }
+}
+
+/* --------------------------------------------------------------------------
+   Lo spazio — gallery, premessa, attrezzature
+   -------------------------------------------------------------------------- */
+.lo-spazio-gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.lo-spazio-premessa { padding-top: clamp(6px, 1.8vw, 20px); }
+.lo-spazio-premessa-label {
+    margin: 0 0 18px;
+    font-family: var(--ui);
+    font-size: .72rem;
+    font-weight: 500;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--gold);
+}
+.lo-spazio-premessa-copy {
+    max-width: 76ch;
+    margin: 0;
+    font-size: clamp(1.24rem, 1.08rem + .72vw, 1.75rem);
+    line-height: 1.46;
+    letter-spacing: -.012em;
+    color: var(--bone);
+}
+.lo-spazio-premessa-copy + .lo-spazio-premessa-copy { margin-top: .8em; }
+.lo-spazio-attrezzature { align-items: start; }
+.lo-spazio-equipment { grid-template-columns: 1fr; gap: 0; margin-top: 0; }
+.lo-spazio-equipment li { padding: 12px 0; font-size: .92rem; line-height: 1.55; }
+.lo-spazio-location-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 200px));
+    align-items: stretch;
+    gap: 12px;
+}
+.lo-spazio-location-actions .btn {
+    width: 100%;
+    justify-content: center;
+    padding-inline: 14px;
+    white-space: nowrap;
+}
+@media (max-width: 1040px) {
+    .lo-spazio-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 560px) {
+    .lo-spazio-gallery { gap: 10px 12px; }
+    .lo-spazio-gallery figcaption { margin-top: 7px; font-size: .64rem; letter-spacing: .07em; line-height: 1.4; }
+    .lo-spazio-location-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
