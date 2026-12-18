@@ -3389,8 +3389,8 @@ body.page-chi-sono {
 .page-chi-sono .chi-sono-pair-media figure { margin: 0; }
 .page-chi-sono .chi-sono-pair-media img {
     display: block;
-    width: calc(50% - 6px);
-    aspect-ratio: 3 / 4;
+    width: 100%;
+    aspect-ratio: 3 / 2;
     object-fit: cover;
     object-position: center;
     border-radius: var(--radius);
@@ -3408,7 +3408,7 @@ body.page-chi-sono {
         margin-bottom: 26px;
     }
     .page-chi-sono .chi-sono-split-media { width: min(100%, 560px); }
-    .page-chi-sono .chi-sono-pair-media { width: calc(50% - 6px); justify-self: center; }
+    .page-chi-sono .chi-sono-pair-media { width: min(100%, 560px); justify-self: start; }
     .page-chi-sono .chi-sono-split-media img { aspect-ratio: 5 / 6; }
     .page-chi-sono .chi-sono-pair-media img { width: 100%; }
     .page-chi-sono .chi-sono-split-copy { grid-column: 1; grid-row: auto; order: 2; }
