@@ -3273,3 +3273,43 @@ body.page-collaborazioni {
     .lo-spazio-gallery { gap: 10px 12px; }
     .lo-spazio-location-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* --------------------------------------------------------------------------
+   Chi sono — pearl longform biografia
+   -------------------------------------------------------------------------- */
+html.page-chi-sono-root {
+    background: #f9f9f9;
+    color-scheme: light;
+    scrollbar-color: var(--gold) #f9f9f9;
+}
+body.page-chi-sono {
+    background: #f9f9f9;
+    color: var(--ink-3);
+    caret-color: var(--ink);
+}
+.page-chi-sono main { background: #f9f9f9; color: var(--ink-3); }
+.page-chi-sono .site-header,
+.page-chi-sono .site-header.is-scrolled,
+.page-chi-sono .site-header.is-solid {
+    background: #000;
+    border-bottom-color: rgba(249, 249, 249, .16);
+}
+.page-chi-sono .site-header.is-scrolled { box-shadow: none; }
+.page-chi-sono .page-hero { color: var(--ink-3); }
+.page-chi-sono .page-hero .display,
+.page-chi-sono .page-hero .display em { color: var(--ink); }
+.page-chi-sono .page-hero .lead { color: #4c4845; }
+.page-chi-sono .page-hero-media .caption {
+    color: #5a5550;
+    border-top-color: rgba(35, 31, 32, .16);
+}
+.page-chi-sono .longform-copy h2 { color: var(--ink); }
+.page-chi-sono .longform-copy p { color: #4c4845; }
+.page-chi-sono .genesi-toc-label { color: var(--ink-3); }
+.page-chi-sono .genesi-toc a { color: #5a5550; }
+.page-chi-sono .genesi-toc a:hover { color: var(--ink); }
+.page-chi-sono .genesi-toc a span,
+.page-chi-sono .chapter-num { color: #5a5550; }
+@media (max-width: 900px) {
+    .page-chi-sono .genesi-toc { border-top-color: rgba(35, 31, 32, .14); }
+}
