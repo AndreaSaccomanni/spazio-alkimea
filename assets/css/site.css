@@ -3077,6 +3077,5 @@ body.page-collaborazioni {
 }
 @media (max-width: 560px) {
     .lo-spazio-gallery { gap: 10px 12px; }
-    .lo-spazio-gallery figcaption { margin-top: 7px; font-size: .64rem; letter-spacing: .07em; line-height: 1.4; }
     .lo-spazio-location-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
