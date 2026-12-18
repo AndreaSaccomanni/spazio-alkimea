@@ -3324,6 +3324,36 @@ body.page-chi-sono {
     color: #000000;
     border-top-color: rgba(35, 31, 32, .16);
 }
+.page-chi-sono .chi-sono-split-media .caption,
+.page-chi-sono .chi-sono-pair-media .caption {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    margin-top: 11px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(35, 31, 32, .16);
+    font-size: .72rem;
+    line-height: 1.35;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    color: #000000;
+}
+.page-chi-sono .chi-sono-split-media .caption span,
+.page-chi-sono .chi-sono-pair-media .caption span { min-width: 0; overflow-wrap: break-word; }
+.page-chi-sono .chi-sono-split-media .caption .caption-right,
+.page-chi-sono .chi-sono-pair-media .caption .caption-right {
+    margin-left: auto;
+    text-align: right;
+}
+.page-chi-sono .chi-sono-pair-media .caption {
+    gap: 3px 8px;
+    margin-top: 8px;
+    padding-top: 8px;
+    font-size: .62rem;
+    letter-spacing: .06em;
+}
 .page-chi-sono .longform-grid { grid-template-columns: minmax(0, 1fr); }
 .page-chi-sono .longform-copy h2 { color: var(--ink); font-weight: 700; }
 .page-chi-sono .longform-copy .genesi-chapter h2 { display: block; }
