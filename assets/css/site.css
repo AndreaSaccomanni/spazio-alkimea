@@ -2742,6 +2742,7 @@ body.page-manifesto {
     margin: 22px 0;
 }
 .workshop-actions:last-child { margin-bottom: 0; }
+.workshop-cta { margin: clamp(26px, 3.5vw, 36px) 0 0; }
 
 @media (max-width: 900px) {
     .workshop-premise-grid { grid-template-columns: 1fr; gap: 26px; }
