@@ -1490,7 +1490,6 @@ strong { font-weight: 600; }
     line-height: 1.65;
 }
 .page-contatti .contatti-hero-copy p { margin: 0; }
-.page-contatti .contatti-hero-copy p:first-child { color: var(--bone); }
 .page-contatti .contatti-hero-grid { align-items: start; }
 .page-contatti .contact-card {
     background: #000;
