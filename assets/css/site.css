@@ -3329,6 +3329,7 @@ body.page-chi-sono {
 .page-chi-sono .longform-copy .genesi-chapter h2 { display: block; }
 .page-chi-sono .chapter-num { display: inline; margin-right: 12px; }
 .page-chi-sono .longform-copy p { color: #000000; max-width: none; }
+.page-chi-sono .genesi-copy p strong { color: #000000; font-weight: 700; }
 .page-chi-sono .chi-sono-title-line { display: inline-block; white-space: nowrap; }
 .page-chi-sono .chi-sono-split {
     display: grid;
@@ -3357,18 +3358,18 @@ body.page-chi-sono {
     grid-template-columns: 1fr;
     gap: 12px;
     align-items: start;
+    justify-self: center;
+    width: calc(50% - 6px);
 }
 .page-chi-sono .chi-sono-pair-media figure { margin: 0; }
 .page-chi-sono .chi-sono-pair-media img {
     display: block;
     width: 100%;
-    aspect-ratio: 13 / 8;
+    aspect-ratio: 3 / 4;
     object-fit: cover;
-    object-position: center 30%;
+    object-position: center;
     border-radius: var(--radius);
 }
-.page-chi-sono .chi-sono-pair-media figure:first-child img { object-position: center 28%; }
-.page-chi-sono .chi-sono-pair-media figure:last-child img { object-position: center 42%; }
 .page-chi-sono .chapter-num { color: var(--gold); }
 @media (max-width: 860px) {
     .page-chi-sono .chi-sono-split { grid-template-columns: 1fr; }
@@ -3379,11 +3380,11 @@ body.page-chi-sono {
         grid-row: auto;
         align-self: start;
         order: 1;
-        width: min(100%, 560px);
         margin-bottom: 26px;
     }
+    .page-chi-sono .chi-sono-split-media { width: min(100%, 560px); }
+    .page-chi-sono .chi-sono-pair-media { width: calc(50% - 6px); }
     .page-chi-sono .chi-sono-split-media img { aspect-ratio: 5 / 6; }
-    .page-chi-sono .chi-sono-pair-media img { aspect-ratio: 5 / 3; }
     .page-chi-sono .chi-sono-split-copy { grid-column: 1; grid-row: auto; order: 2; }
 }
 @media (max-width: 620px) {
