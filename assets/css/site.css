@@ -2577,3 +2577,229 @@ body.page-manifesto {
     .genesi-toc { grid-template-columns: 1fr; }
     .genesi-name-parts > div { grid-template-columns: 3.5rem minmax(0, 1fr); }
 }
+
+/* --------------------------------------------------------------------------
+   Workshop, eventi e collaborazioni
+   -------------------------------------------------------------------------- */
+.workshop-hero {
+    padding-top: clamp(48px, 7vw, 92px);
+    padding-bottom: clamp(34px, 5vw, 58px);
+    text-align: center;
+}
+.workshop-mark {
+    width: clamp(78px, 8vw, 106px);
+    height: auto;
+    margin: 0 auto clamp(22px, 3vw, 32px);
+}
+.workshop-hero h1 {
+    margin-inline: auto;
+    font-size: clamp(2.7rem, 6.4vw, 5.2rem);
+    line-height: .98;
+    color: var(--bone);
+}
+.workshop-hero h1 em { color: var(--gold); font-weight: 600; }
+.workshop-premise {
+    padding-block: clamp(44px, 6.5vw, 78px);
+    border-block: 1px solid var(--line);
+    background: var(--ink-2);
+}
+.workshop-premise-grid {
+    display: grid;
+    grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
+    gap: clamp(30px, 6vw, 82px);
+    align-items: start;
+}
+.workshop-premise h2 {
+    margin: 0;
+    max-width: 18ch;
+    font-size: clamp(2rem, 4vw, 3.45rem);
+    line-height: 1.04;
+    letter-spacing: -.028em;
+    color: var(--bone);
+}
+.workshop-premise h2 em { color: var(--gold); font-weight: 600; }
+.workshop-premise-copy p {
+    color: var(--muted);
+    font-size: clamp(.98rem, .95rem + .15vw, 1.05rem);
+    line-height: 1.72;
+}
+.workshop-premise-copy p + p { margin-top: 1.15em; }
+.workshop-body {
+    padding-top: clamp(44px, 6vw, 78px);
+    padding-bottom: clamp(64px, 9vw, 120px);
+}
+.workshop-layout {
+    display: grid;
+    grid-template-columns: minmax(170px, 230px) minmax(0, 760px);
+    gap: clamp(30px, 6vw, 82px);
+    align-items: start;
+}
+.workshop-aside {
+    position: sticky;
+    top: calc(var(--header-h) + 28px);
+    align-self: start;
+    border-top: 1px solid var(--line);
+    padding-top: 18px;
+}
+.workshop-main { min-width: 0; }
+.workshop-faq { border-top: 1px solid var(--line); }
+.workshop-faq details { border-bottom: 1px solid var(--line); }
+.workshop-faq details[id] { scroll-margin-top: 0; }
+.workshop-faq summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: clamp(20px, 2.8vw, 28px) 0;
+    cursor: pointer;
+    list-style: none;
+}
+.workshop-faq summary::-webkit-details-marker { display: none; }
+.workshop-faq-title {
+    min-width: 0;
+    font-family: var(--display);
+    font-size: clamp(1.45rem, 2.8vw, 2.1rem);
+    font-weight: 300;
+    line-height: 1.05;
+    letter-spacing: -.025em;
+    color: var(--bone);
+}
+.workshop-toggle {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--ui);
+    font-size: .62rem;
+    font-weight: 500;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    white-space: nowrap;
+    transition: color .18s var(--ease);
+}
+.workshop-faq details:hover .workshop-toggle,
+.workshop-faq details[open] .workshop-toggle { color: var(--bone); }
+.workshop-toggle-close { display: none; }
+.workshop-faq details[open] .workshop-toggle-open { display: none; }
+.workshop-faq details[open] .workshop-toggle-close { display: inline; }
+.workshop-toggle-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    font-family: var(--body);
+    font-size: 1.55rem;
+    font-weight: 300;
+    line-height: 1;
+    color: var(--gold);
+}
+.workshop-toggle-icon::before { content: "+"; }
+.workshop-faq details[open] .workshop-toggle-icon::before { content: "–"; }
+.workshop-panel { padding: 2px 0 clamp(26px, 3.6vw, 42px); }
+.workshop-panel p {
+    max-width: 64ch;
+    color: var(--muted);
+    font-size: .96rem;
+    line-height: 1.72;
+}
+.workshop-panel .workshop-tagline {
+    color: var(--bone);
+    font-family: var(--display);
+    font-size: clamp(1.12rem, 1.5vw, 1.3rem);
+    line-height: 1.38;
+}
+.workshop-sub + .workshop-sub {
+    margin-top: clamp(30px, 4vw, 46px);
+    padding-top: clamp(24px, 3vw, 34px);
+    border-top: 1px solid var(--line);
+}
+.workshop-sub h3 {
+    margin: 0 0 12px;
+    font-size: clamp(1.45rem, 2.4vw, 1.9rem);
+    line-height: 1.1;
+    letter-spacing: -.02em;
+    color: var(--bone);
+}
+.workshop-sub h3 a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: var(--gold);
+    text-decoration-thickness: 1px;
+    text-underline-offset: .14em;
+    transition: color .18s var(--ease);
+}
+.workshop-sub h3 a:hover { color: var(--gold); }
+.workshop-sub h3 sup { font-size: .44em; line-height: 0; }
+.workshop-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 22px 0;
+}
+.workshop-actions:last-child { margin-bottom: 0; }
+
+@media (max-width: 900px) {
+    .workshop-premise-grid { grid-template-columns: 1fr; gap: 26px; }
+    .workshop-premise h2 { max-width: 22ch; }
+    .workshop-layout { grid-template-columns: 1fr; gap: 30px; }
+    .workshop-aside {
+        position: static;
+        border-top: 0;
+        padding-top: 0;
+    }
+}
+@media (max-width: 640px) {
+    .workshop-hero {
+        padding-top: clamp(38px, 9vw, 54px);
+        padding-bottom: 30px;
+    }
+    .workshop-mark {
+        width: clamp(70px, 18vw, 92px);
+        margin-bottom: 20px;
+    }
+    .workshop-hero h1 {
+        font-size: clamp(2.35rem, 10vw, 3.2rem);
+        line-height: 1;
+    }
+    .workshop-premise { padding-block: 38px; }
+    .workshop-premise h2 { font-size: clamp(1.75rem, 7vw, 2.25rem); }
+    .workshop-body {
+        padding-top: 34px;
+        padding-bottom: 68px;
+    }
+    .workshop-faq summary {
+        gap: 12px;
+        align-items: flex-start;
+        padding: 18px 0;
+    }
+    .workshop-faq-title {
+        font-size: clamp(1.22rem, 5.2vw, 1.55rem);
+        line-height: 1.1;
+    }
+    .workshop-toggle {
+        gap: 6px;
+        padding-top: 4px;
+        font-size: .56rem;
+        letter-spacing: .08em;
+    }
+    .workshop-toggle-icon {
+        width: 14px;
+        height: 14px;
+        font-size: 1.25rem;
+    }
+    .workshop-sub h3 { font-size: 1.38rem; }
+    .workshop-panel p {
+        font-size: .93rem;
+        line-height: 1.68;
+    }
+    .workshop-actions .btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .workshop-toggle,
+    .workshop-sub h3 a { transition: none; }
+}
