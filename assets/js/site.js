@@ -165,6 +165,133 @@
         }
     }
 
+    /* Video player (Chi sono): play/pause, seek and volume controls. */
+    var videoPlayers = document.querySelectorAll("[data-video-player]");
+    Array.prototype.forEach.call(videoPlayers, function (root) {
+        var video = root.querySelector("video");
+        if (!video) return;
+        var toggles = root.querySelectorAll("[data-video-toggle]");
+        var seek = root.querySelector("[data-video-seek]");
+        var time = root.querySelector("[data-video-time]");
+        var mute = root.querySelector("[data-video-mute]");
+        var volume = root.querySelector("[data-video-volume]");
+        var lastVolume = 1;
+
+        if ("controls" in video) video.removeAttribute("controls");
+        root.classList.add("is-enhanced");
+
+        var formatTime = function (seconds) {
+            if (!isFinite(seconds) || seconds < 0) return "0:00";
+            var total = Math.floor(seconds);
+            var mins = Math.floor(total / 60);
+            var secs = total % 60;
+            return mins + ":" + (secs < 10 ? "0" : "") + secs;
+        };
+
+        var setRangeFill = function (input) {
+            if (!input) return;
+            var min = parseFloat(input.min) || 0;
+            var max = parseFloat(input.max) || 100;
+            var value = parseFloat(input.value) || 0;
+            var pct = max > min ? ((value - min) / (max - min)) * 100 : 0;
+            input.style.setProperty("--fill", pct + "%");
+        };
+
+        setRangeFill(seek);
+        setRangeFill(volume);
+
+        var setToggleState = function () {
+            var playing = !video.paused && !video.ended;
+            var label = playing ? "Metti in pausa" : (video.ended ? "Riavvia video" : "Riproduci video");
+            root.classList.toggle("is-playing", playing);
+            Array.prototype.forEach.call(toggles, function (button) {
+                var icon = button.querySelector("use");
+                if (icon) icon.setAttribute("href", playing ? "#i-pause" : "#i-play");
+                if (button.hasAttribute("aria-label")) button.setAttribute("aria-label", label);
+            });
+        };
+
+        var setVolumeState = function () {
+            if (!volume || !mute) return;
+            var muted = video.muted || video.volume === 0;
+            volume.value = String(muted ? 0 : video.volume);
+            setRangeFill(volume);
+            mute.setAttribute("aria-pressed", muted ? "true" : "false");
+            mute.setAttribute("aria-label", muted ? "Attiva audio" : "Disattiva audio");
+            var icon = mute.querySelector("use");
+            if (icon) icon.setAttribute("href", muted ? "#i-volume-muted" : "#i-volume");
+        };
+
+        var syncTime = function () {
+            var duration = video.duration;
+            var current = video.currentTime;
+            if (seek && isFinite(duration) && duration > 0) {
+                seek.value = String((current / duration) * 100);
+                setRangeFill(seek);
+            }
+            if (time) time.textContent = formatTime(current) + " / " + formatTime(duration);
+        };
+
+        var play = function () {
+            var promise = video.play();
+            if (promise && typeof promise.catch === "function") promise.catch(function () {});
+        };
+
+        var togglePlayback = function () {
+            if (video.paused || video.ended) play(); else video.pause();
+        };
+
+        Array.prototype.forEach.call(toggles, function (button) {
+            button.addEventListener("click", togglePlayback);
+        });
+
+        video.addEventListener("click", togglePlayback);
+
+        if (seek) {
+            seek.addEventListener("input", function () {
+                if (!isFinite(video.duration) || video.duration <= 0) return;
+                video.currentTime = (parseFloat(seek.value) / 100) * video.duration;
+                setRangeFill(seek);
+            });
+        }
+
+        if (mute && volume) {
+            mute.addEventListener("click", function () {
+                if (video.muted || video.volume === 0) {
+                    video.muted = false;
+                    video.volume = lastVolume > 0 ? lastVolume : 1;
+                } else {
+                    lastVolume = video.volume;
+                    video.muted = true;
+                }
+                setVolumeState();
+            });
+            volume.addEventListener("input", function () {
+                var value = parseFloat(volume.value);
+                video.volume = value;
+                if (value > 0) lastVolume = value;
+                video.muted = value === 0;
+                setVolumeState();
+            });
+        }
+
+        video.addEventListener("play", setToggleState);
+        video.addEventListener("pause", setToggleState);
+        video.addEventListener("ended", setToggleState);
+        video.addEventListener("timeupdate", syncTime);
+        video.addEventListener("volumechange", setVolumeState);
+        video.addEventListener("loadedmetadata", function () {
+            if (volume) volume.value = String(video.muted ? 0 : video.volume);
+            setVolumeState();
+            syncTime();
+        });
+
+        if (volume) volume.value = String(video.volume);
+        setVolumeState();
+        setToggleState();
+        syncTime();
+    });
+
     /* Small browser-surface detail: the year in the footer. */
     var year = document.querySelector("[data-year]");
     if (year) year.textContent = String(new Date().getFullYear());
