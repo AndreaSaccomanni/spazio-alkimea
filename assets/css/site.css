@@ -2545,6 +2545,13 @@ body.page-manifesto {
 .genesi-board img { display: block; width: 100%; height: auto; }
 .genesi-copy .link-row { margin-top: clamp(32px, 4vw, 44px); }
 
+.come-funziona-closing {
+    margin-top: clamp(42px, 6vw, 68px);
+    max-width: 64ch;
+}
+.come-funziona-closing h2 { font-size: clamp(1.8rem, 3.4vw, 2.7rem); }
+.come-funziona-closing p { margin-top: 14px; }
+
 @media (max-width: 900px) {
     .metodo-aside { position: static; order: 0; }
     .metodo-aside dl { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 22px; }
