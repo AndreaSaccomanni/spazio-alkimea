@@ -22,7 +22,7 @@
 
 .cookie-banner__inner {
     display: flex;
-    align-items: center;
+    align-items: flex-end;
     justify-content: space-between;
     gap: 16px 28px;
     flex-wrap: wrap;
@@ -31,6 +31,7 @@
 .cookie-banner__copy {
     flex: 1 1 420px;
     min-width: 0;
+    padding-right: 52px;
 }
 
 .cookie-banner h2 {
@@ -75,6 +76,7 @@
 .cookie-banner__actions {
     display: flex;
     align-items: center;
+    align-self: flex-end;
     flex-wrap: wrap;
     gap: 10px;
 }
@@ -107,7 +109,12 @@
 }
 
 .cookie-banner .cookie-banner__close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    z-index: 2;
     width: 44px;
+    height: 44px;
     padding: 0;
     font-size: 1.35rem;
     letter-spacing: 0;
