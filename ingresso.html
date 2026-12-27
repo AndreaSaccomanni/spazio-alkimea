@@ -26,6 +26,7 @@
     <meta property="og:image:alt" content="Spazio Alkimea — Educati al benessere.">
     <meta name="twitter:card" content="summary_large_image">
     
+    <link rel="stylesheet" href="assets/css/consent.css?v=20261271">
 </head>
 <body class="page-ingresso">
     <a class="skip-link" href="#contenuto">Vai al contenuto</a>
@@ -185,10 +186,26 @@
         </div>
         <div class="footer-bottom">
             <p>© <span data-year>2026</span> Spazio Alkimea · Tutti i diritti riservati</p>
+            <p class="footer-legal">P.IVA 04167731209 · <a href="privacy.html">Privacy e cookie</a> · <button type="button" class="footer-link-button" data-cookie-open>Preferenze cookie</button></p>
         </div>
     </div>
 </footer>
 
+    <div id="cookieBanner" class="cookie-banner" role="dialog" aria-modal="false" aria-labelledby="cookieTitle" hidden>
+        <div class="cookie-banner__inner">
+            <div class="cookie-banner__copy">
+                <h2 id="cookieTitle">Cookie e contenuti esterni</h2>
+                <p>Questo sito non usa cookie di profilazione. La scelta del banner resta solo in questa scheda. Mappe, video e servizi di terze parti si caricano solo dopo un tuo clic o con il consenso. <a href="privacy.html">Informativa privacy e cookie</a>.</p>
+            </div>
+            <div class="cookie-banner__actions">
+                <button type="button" class="cookie-banner__close" data-cookie-action="necessary" aria-label="Chiudi senza accettare: solo cookie necessari">×</button>
+                <button type="button" class="cookie-banner__btn" data-cookie-action="necessary">Solo necessari</button>
+                <button type="button" class="cookie-banner__btn cookie-banner__btn--all" data-cookie-action="all">Accetta tutti</button>
+            </div>
+        </div>
+    </div>
+
     <script src="assets/js/site.js?v=20261242" defer></script>
+    <script src="assets/js/consent.js?v=20261271" defer></script>
 </body>
 </html>

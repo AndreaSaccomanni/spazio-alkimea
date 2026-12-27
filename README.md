@@ -1,6 +1,6 @@
 # Spazio Alkimea — sito statico
 
-Sito multi-pagina per **Spazio Alkimea**, lo studio privato di movimento e allenamento di **Giacomo Spaccini** a Orvieto. Nessun database, autenticazione, form o cookie di profilazione: solo HTML, CSS, JavaScript e immagini, pronti per GitHub Pages e per un dominio personalizzato.
+Sito multi-pagina per **Spazio Alkimea**, lo studio privato di movimento e allenamento di **Giacomo Spaccini** a Orvieto. Nessun database, autenticazione, form o cookie di profilazione: solo HTML, CSS, JavaScript e immagini, pronti per GitHub Pages e per un dominio personalizzato. Il banner cookie salva la sola preferenza in `sessionStorage` e l'informativa è in `privacy.html`.
 
 ## La direzione
 
@@ -25,9 +25,10 @@ Il sito riprende il profilo Instagram [@spazio_alkimea](https://www.instagram.co
 | `lo-spazio.html` | Galleria, attrezzi, indirizzo e accesso su appuntamento |
 | `chi-sono.html` | Giacomo Spaccini: biografia, formazione e visione |
 | `contatti.html` | Telefono, WhatsApp, indirizzo, come funziona il primo colloquio |
+| `privacy.html` | Informativa privacy e cookie, dati, hosting, diritti e preferenze |
 | `404.html` | Pagina di errore autonoma per GitHub Pages |
 
-Asset: `assets/css/site.css`, `assets/js/site.js`, `assets/fonts/` (Source Serif 4 e Poppins, SIL OFL), `assets/img/` (logo ufficiale, foto derivate dal profilo Instagram e grafica del brand).
+Asset: `assets/css/site.css`, `assets/css/consent.css`, `assets/js/site.js`, `assets/js/consent.js`, `assets/fonts/` (Source Serif 4 e Poppins, SIL OFL), `assets/img/` (logo ufficiale, foto derivate dal profilo Instagram e grafica del brand).
 
 ## Anteprima locale
 
@@ -74,6 +75,8 @@ Tutti i link interni e gli asset sono relativi, quindi il sito funziona sia nell
 ## Scelte tecniche
 
 - Nessuna build, nessuna dipendenza runtime, nessuna richiesta a servizi terzi.
+- Banner cookie su ogni pagina con X, Solo necessari, Accetta tutti e Preferenze cookie nel footer. La scelta è salvata in `sessionStorage` (`spazio_alkimea_cookie_consent`, versione 1) e vale per la scheda; eventuali iframe o script esterni vanno marcati con `data-consent-embed` / `iframe[data-consent-src]` / `script[type="text/plain"][data-consent-src]` e partono solo dopo il consenso. Oggi non ci sono contenuti esterni automatici.
+- P.IVA 04167731209 nel footer di ogni pagina, in `404.html` e nell'informativa privacy. Indirizzo completo della sede ed email privacy sono ancora segnaposto in `privacy.html`.
 - Font self-hosted in WOFF2, preload dei tre pesi usati above the fold.
 - Immagini WebP con `width`/`height`, `loading="lazy"` sotto la piega e `fetchpriority="high"` sull'hero.
 - Animazione d'ingresso dell'hero in CSS; menu mobile e header in JavaScript vanilla; solo `transform`/`opacity`.

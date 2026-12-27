@@ -3440,3 +3440,56 @@ body.page-chi-sono {
         font-size: clamp(1.1rem, 6.5vw, 2.55rem);
     }
 }
+
+/* --------------------------------------------------------------------------
+   Privacy e cookie
+   -------------------------------------------------------------------------- */
+
+.page-privacy .longform-grid { grid-template-columns: minmax(170px, 220px) minmax(0, 74ch); }
+.page-privacy .longform-aside { display: block; position: sticky; top: calc(var(--header-h) + 28px); }
+.page-privacy .longform-aside p { margin: 0 0 8px; color: var(--muted); font-size: .78rem; letter-spacing: .02em; max-width: 24ch; }
+.page-privacy .longform-aside p.legal-meta { color: var(--gold); font-family: var(--ui); font-size: .68rem; letter-spacing: .12em; text-transform: uppercase; }
+.page-privacy .longform-aside strong { color: var(--bone); font-weight: 400; }
+
+.legal-prose { min-width: 0; }
+.legal-prose h2 { margin: 38px 0 12px; font-size: clamp(1.4rem, 2.1vw, 1.85rem); line-height: 1.15; letter-spacing: -.015em; }
+.legal-prose h2:first-child { margin-top: 0; }
+.legal-prose h3 { margin: 24px 0 8px; font-family: var(--ui); font-size: .95rem; font-weight: 600; line-height: 1.3; letter-spacing: .01em; color: var(--bone); }
+.legal-prose p, .legal-prose li { color: var(--muted); }
+.legal-prose p { max-width: 70ch; }
+.legal-prose p strong, .legal-prose li strong { color: var(--bone); }
+.legal-prose ul { margin: 14px 0 22px; display: grid; gap: 8px; }
+.legal-prose ul li { position: relative; padding-left: 20px; }
+.legal-prose ul li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: .68em;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--gold);
+}
+.legal-prose a { color: var(--bone); text-decoration-color: var(--gold); }
+.legal-prose a:hover { color: var(--gold); }
+.legal-prose code {
+    padding: .12em .36em;
+    border-radius: 4px;
+    background: rgba(249, 249, 249, .09);
+    color: var(--bone);
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: .88em;
+}
+.legal-prose .legal-placeholder {
+    display: inline-block;
+    padding: .05em .35em;
+    border: 1px dashed rgba(249, 249, 249, .45);
+    border-radius: 4px;
+    color: var(--gold);
+}
+
+@media (max-width: 860px) {
+    .page-privacy .longform-grid { grid-template-columns: 1fr; gap: 28px; }
+    .page-privacy .longform-aside { position: static; }
+    .page-privacy .longform-aside p { max-width: 44ch; }
+}

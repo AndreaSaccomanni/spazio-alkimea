@@ -1,0 +1,176 @@
+/* ==========================================================================
+   Spazio Alkimea — banner cookie, preferenze e footer legale
+   ========================================================================== */
+
+[hidden] { display: none !important; }
+
+.cookie-banner {
+    position: fixed;
+    left: 50%;
+    bottom: 16px;
+    z-index: 200;
+    transform: translateX(-50%);
+    width: min(1120px, calc(100% - 2 * var(--gutter, 20px)));
+    padding: clamp(16px, 2.2vw, 24px);
+    background: #0b0b0b;
+    color: #f9f9f9;
+    border: 1px solid rgba(249, 249, 249, .28);
+    border-radius: var(--radius, 12px);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, .55);
+    font-family: var(--ui, system-ui, -apple-system, "Segoe UI", sans-serif);
+}
+
+.cookie-banner__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px 28px;
+    flex-wrap: wrap;
+}
+
+.cookie-banner__copy {
+    flex: 1 1 420px;
+    min-width: 0;
+}
+
+.cookie-banner h2 {
+    margin: 0 0 6px;
+    color: #f9f9f9;
+    font-family: var(--display, Georgia, "Times New Roman", serif);
+    font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: -.01em;
+    text-wrap: balance;
+}
+
+.cookie-banner p {
+    margin: 0;
+    max-width: 68ch;
+    color: #f2f2f2;
+    font-family: inherit;
+    font-size: .84rem;
+    line-height: 1.55;
+}
+
+.cookie-banner a {
+    display: inline;
+    min-height: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: none;
+    color: #fdc55b;
+    font: inherit;
+    letter-spacing: inherit;
+    line-height: inherit;
+    text-transform: none;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: .18em;
+}
+
+.cookie-banner a:hover { color: #fde2ae; }
+
+.cookie-banner__actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.cookie-banner button {
+    min-height: 44px;
+    padding: 0 16px;
+    border: 1px solid rgba(249, 249, 249, .4);
+    border-radius: 8px;
+    background: transparent;
+    color: #f9f9f9;
+    font-family: inherit;
+    font-size: .68rem;
+    font-weight: 600;
+    letter-spacing: .11em;
+    line-height: 1.2;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: border-color .18s ease, color .18s ease, background-color .18s ease;
+}
+
+.cookie-banner button:hover {
+    border-color: #fdc55b;
+    color: #fdc55b;
+}
+
+.cookie-banner button:focus-visible {
+    outline: 3px solid #fdc55b;
+    outline-offset: 3px;
+}
+
+.cookie-banner .cookie-banner__close {
+    width: 44px;
+    padding: 0;
+    font-size: 1.35rem;
+    letter-spacing: 0;
+    line-height: 1;
+    text-transform: none;
+}
+
+.cookie-banner .cookie-banner__btn--all {
+    background: #fdc55b;
+    border-color: #fdc55b;
+    color: #000000;
+}
+
+.cookie-banner .cookie-banner__btn--all:hover {
+    background: #eab34a;
+    border-color: #eab34a;
+    color: #000000;
+}
+
+/* Footer legale */
+.footer-legal {
+    margin: 0;
+    text-align: right;
+}
+
+.footer-legal a {
+    text-decoration: none;
+}
+
+.footer-legal .footer-link-button {
+    display: inline;
+    padding: 0;
+    border: 0;
+    border-bottom: 1px solid transparent;
+    border-radius: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    letter-spacing: inherit;
+    line-height: inherit;
+    text-transform: inherit;
+    cursor: pointer;
+}
+
+.footer-legal .footer-link-button:hover {
+    color: var(--gold, #fdc55b);
+    border-color: var(--gold, #fdc55b);
+}
+
+@media (max-width: 720px) {
+    .cookie-banner {
+        bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+        width: calc(100% - 20px);
+        padding: 16px;
+    }
+
+    .cookie-banner__inner { align-items: stretch; }
+
+    .cookie-banner__actions { width: 100%; }
+
+    .cookie-banner__actions .cookie-banner__btn {
+        flex: 1 1 auto;
+    }
+
+    .footer-legal { text-align: left; }
+}
